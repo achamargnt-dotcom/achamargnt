@@ -1,0 +1,1354 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>E-Modul PJOK Kelas 6</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{
+  /* Layout: kanvas lebar untuk smartboard. Tiap kegiatan belajar punya satu blok warna penuh, huruf besar, tombol besar. Tema Ceria adalah dasarnya. */
+  --bg:#EEF7FF; --surface:#FFFFFF; --ink:#14213D; --muted:#4A5B78; --line:#C3D6EE; --soft:#DCEBFA;
+  --accent:#2358D6; --on-kb:#FFFFFF;
+  --ok:#1B7F46; --ok-bg:#DDF2E4; --bad:#B3321F; --bad-bg:#FBE1DC;
+  --kb1:#C94A08; --kb2:#D1175A; --kb3:#2358D6; --kb4:#10803F; --kb5:#7C3AED;
+  --star:#F2A100;
+  --pat:radial-gradient(rgba(35,88,214,.10) 2.5px,transparent 3px); --patsize:30px 30px; --patpos:0 0;
+  --kb:var(--accent);
+  --f-display:"Fredoka","Trebuchet MS",system-ui,sans-serif;
+  --f-body:"Nunito Sans","Segoe UI",system-ui,sans-serif;
+  --s:1;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme]){
+    --bg:#0D1A1D; --surface:#162A2E; --ink:#E9F2EE; --muted:#A3B8BC; --line:#2C444A; --soft:#1E353A;
+    --accent:#7FB6E6; --on-kb:#0D1A1D;
+    --ok:#5FD08E; --ok-bg:#153A26; --bad:#FF8F7E; --bad-bg:#432019;
+    --kb1:#FF9356; --kb2:#FF7F9F; --kb3:#86AEFF; --kb4:#62D492; --kb5:#BE9BF2; --star:#FFC93C;
+    --pat:none; --patsize:auto; --patpos:0 0;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="permen"]{
+  --bg:#FFEFF6; --surface:#FFFFFF; --ink:#3A1030; --muted:#7A3F69; --line:#F2BBD6; --soft:#FFDCEB;
+  --accent:#D6246E; --on-kb:#FFFFFF;
+  --kb1:#D6246E; --kb2:#7B3FE4; --kb3:#0B7F8E; --kb4:#C25400; --kb5:#2B7F00; --star:#FFB000;
+  --pat:radial-gradient(#F8B6D5 3px,transparent 3.5px); --patsize:34px 34px; --patpos:0 0;
+}
+:root[data-theme="samudra"]{
+  --bg:#E2F5FA; --surface:#FFFFFF; --ink:#062C45; --muted:#3B6781; --line:#AEDAE8; --soft:#C8EAF3;
+  --accent:#0079A6; --on-kb:#FFFFFF;
+  --kb1:#CC3F22; --kb2:#0069B5; --kb3:#00767F; --kb4:#5B3FC4; --kb5:#B8155A; --star:#FFB000;
+  --pat:repeating-linear-gradient(0deg,rgba(0,121,166,.08) 0 3px,transparent 3px 24px); --patsize:auto; --patpos:0 0;
+}
+:root[data-theme="hutan"]{
+  --bg:#E9F4D8; --surface:#FFFFFF; --ink:#1B3512; --muted:#4B6B3A; --line:#BED9A6; --soft:#D5E9BC;
+  --accent:#3F7A0B; --on-kb:#FFFFFF;
+  --kb1:#BA5508; --kb2:#A12A2A; --kb3:#2A66AD; --kb4:#3F7A0B; --kb5:#77399A; --star:#F2A100;
+  --pat:radial-gradient(rgba(63,122,11,.12) 4px,transparent 4.5px); --patsize:42px 42px; --patpos:0 0;
+}
+:root[data-theme="pelangi"]{
+  --bg:#FFF4CC; --surface:#FFFFFF; --ink:#2A1B4D; --muted:#5A4784; --line:#EBD58A; --soft:#FFE79A;
+  --accent:#7A2FF2; --on-kb:#FFFFFF;
+  --kb1:#D92B1A; --kb2:#B85F00; --kb3:#1A7F3A; --kb4:#1D5FD0; --kb5:#8226D9; --star:#FF9F0A;
+  --pat:repeating-linear-gradient(90deg,rgba(217,43,26,.07) 0 12px,rgba(255,159,10,.09) 12px 24px,rgba(26,127,58,.07) 24px 36px,rgba(29,95,208,.07) 36px 48px,rgba(130,38,217,.07) 48px 60px); --patsize:auto; --patpos:0 0;
+}
+:root[data-theme="roket"]{
+  --bg:#0B0B2B; --surface:#17174A; --ink:#F2EFFF; --muted:#B7B3E6; --line:#34347A; --soft:#232366;
+  --accent:#6FE7FF; --on-kb:#0B0B2B;
+  --ok:#5BF0A0; --ok-bg:#123D3A; --bad:#FF8A8A; --bad-bg:#4A1B3A;
+  --kb1:#FF8A4C; --kb2:#FF5FA2; --kb3:#62B0FF; --kb4:#5BF0A0; --kb5:#C49BFF; --star:#FFE15A;
+  --pat:radial-gradient(rgba(255,255,255,.55) 1px,transparent 1.6px),radial-gradient(rgba(255,255,255,.35) 1px,transparent 1.6px); --patsize:90px 90px,90px 90px; --patpos:0 0,45px 45px;
+  color-scheme:dark;
+}
+:root[data-theme="malam"]{
+  --bg:#0D1A1D; --surface:#162A2E; --ink:#E9F2EE; --muted:#A3B8BC; --line:#2C444A; --soft:#1E353A;
+  --accent:#7FB6E6; --on-kb:#0D1A1D;
+  --ok:#5FD08E; --ok-bg:#153A26; --bad:#FF8F7E; --bad-bg:#432019;
+  --kb1:#FF9356; --kb2:#FF7F9F; --kb3:#86AEFF; --kb4:#62D492; --kb5:#BE9BF2; --star:#FFC93C;
+  --pat:none; --patsize:auto; --patpos:0 0;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{
+  background:var(--bg); color:var(--ink);
+  font:400 calc(clamp(18px, 1.15vw + 10px, 28px) * var(--s))/1.5 var(--f-body);
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+  padding-block:20px 28px;
+}
+body.dock-open{padding-bottom:9em}
+.wrap{max-width:1400px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.9em,4.2vw,3.2em)}
+h2{font-size:1.6em}
+h3{font-size:1.15em}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:4px solid var(--accent);outline-offset:3px}
+
+.top{display:flex;flex-wrap:wrap;gap:.6em 1em;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:.6em;font-family:var(--f-display);font-weight:600;font-size:1.15em;min-width:0}
+.brand svg{width:1.9em;height:1.9em;flex:none;color:var(--kb1)}
+.brand span{font-family:var(--f-body);font-weight:700;color:var(--muted);font-size:.8em}
+.ctl{display:flex;flex-wrap:wrap;gap:.45em}
+.btn{
+  min-height:2.6em;padding:0 1em;border-radius:14px;border:2px solid var(--line);
+  background:var(--surface);font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  transition:transform .12s, border-color .12s;
+}
+.btn:hover{border-color:var(--kb,var(--accent))}
+.btn:active{transform:scale(.97)}
+.btn.solid{background:var(--kb,var(--accent));color:var(--on-kb);border-color:transparent}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn.sm{min-height:2.2em;font-size:.85em;padding:0 .8em}
+
+.chips{display:flex;flex-wrap:wrap;gap:.5em;margin:1em 0 1.4em}
+.chip{
+  min-height:2.6em;padding:0 1em;border-radius:999px;border:2px solid var(--line);background:var(--surface);
+  font-weight:800;font-size:.85em;
+}
+.chip[aria-current="page"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip i{font-style:normal;display:inline-block;width:.7em;height:.7em;border-radius:50%;margin-right:.45em;vertical-align:baseline}
+
+/* Beranda */
+.hero{position:relative;padding:1.2em 0 1.6em;overflow:hidden}
+.hero .eyebrow{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.72em;color:var(--muted)}
+.hero h1{margin:.2em 0 .3em;max-width:12em}
+.hero .lead{max-width:30em;font-size:1.15em;color:var(--muted)}
+.hero svg{position:absolute;right:-2%;top:0;width:min(46%,34em);height:100%;color:var(--line);pointer-events:none}
+@media (max-width:760px){.hero svg{opacity:.5}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:1em}
+.kbcard{
+  text-align:left;border:0;border-radius:22px;padding:1.1em 1.2em 1.2em;min-height:12em;
+  background:var(--c);color:var(--on-kb);display:flex;flex-direction:column;gap:.5em;position:relative;
+  transition:transform .15s;
+}
+.kbcard:hover{transform:translateY(-3px)}
+.kbcard .no{font-weight:800;letter-spacing:.1em;font-size:.8em;text-transform:uppercase;opacity:.9}
+.kbcard h2{font-size:1.5em;max-width:8em}
+.kbcard p{font-size:.88em;opacity:.95;max-width:16em}
+.kbcard svg{position:absolute;right:.9em;top:.9em;width:3em;height:3em;opacity:.95}
+.kbcard .meta{margin-top:auto;font-weight:800;font-size:.8em}
+.kbcard.plain{background:var(--surface);color:var(--ink);border:2px solid var(--line)}
+.kbcard.plain .no{color:var(--muted)}
+.panel{background:var(--surface);border:2px solid var(--line);border-radius:22px;padding:1.2em 1.4em}
+.safety{margin-top:1.2em;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1em 2em;align-items:start}
+.safety ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:.7em 1.4em}
+.safety li{padding-left:1.6em;position:relative}
+.safety li::before{content:"";position:absolute;left:0;top:.5em;width:.8em;height:.8em;border-radius:50%;background:var(--kb2)}
+@media (max-width:760px){.safety{grid-template-columns:1fr}}
+
+/* Halaman KB */
+.kbhead{display:flex;flex-wrap:wrap;gap:.4em 1em;align-items:center;margin-bottom:.2em}
+.badge{background:var(--kb);color:var(--on-kb);border-radius:12px;padding:.2em .7em;font-family:var(--f-display);font-weight:600;font-size:1.1em}
+.sub{color:var(--muted);font-size:1.05em;margin:.3em 0 1em}
+.tabs{display:flex;flex-wrap:wrap;gap:.5em;margin:.4em 0 1.2em}
+.tab{min-height:2.7em;padding:0 1.3em;border-radius:14px;border:2px solid var(--line);background:var(--surface);font-weight:800}
+.tab[aria-selected="true"]{background:var(--kb);color:var(--on-kb);border-color:transparent}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:1em}
+.cols > *{min-width:0}
+.big{font-size:1.45em;line-height:1.4;font-family:var(--f-display);font-weight:500}
+.label{font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.72em;color:var(--muted);margin-bottom:.5em}
+.list{margin:0;padding-left:1.2em;display:grid;gap:.4em}
+.callout{background:var(--soft);border-radius:18px;padding:1em 1.2em;font-size:1.1em}
+
+.topics{display:flex;flex-wrap:wrap;gap:.5em;margin-bottom:1em}
+.tp{min-height:2.4em;padding:0 1.1em;border-radius:999px;border:2px solid var(--line);background:var(--surface);font-weight:800}
+.tp[aria-pressed="true"]{border-color:var(--kb);background:var(--kb);color:var(--on-kb)}
+.intro{font-size:1.1em;color:var(--muted);margin-bottom:.8em}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1em 1.4em;align-items:center;background:var(--surface);border:2px solid var(--line);border-radius:24px;padding:1.2em 1.5em;min-height:9em}
+.num{width:2.3em;height:2.3em;border-radius:50%;background:var(--kb);color:var(--on-kb);display:grid;place-items:center;font-family:var(--f-display);font-weight:600;font-size:2.2em;line-height:1}
+.stxt h3{font-size:1.2em;color:var(--kb);margin-bottom:.15em}
+.stxt p{font-size:1.5em;line-height:1.35;font-weight:600}
+@media (max-width:560px){.step{grid-template-columns:1fr}.num{font-size:1.8em}}
+.stepnav{display:flex;flex-wrap:wrap;gap:.8em;align-items:center;justify-content:space-between;margin-top:1em}
+.dots{display:flex;gap:.5em;align-items:center;flex-wrap:wrap;justify-content:center}
+.dot{width:1.1em;height:1.1em;border-radius:50%;border:2px solid var(--kb);background:transparent;padding:0}
+.dot[aria-current="step"]{background:var(--kb)}
+.note{margin-top:1em;font-size:.95em;color:var(--muted)}
+
+.seg{display:flex;gap:4px;height:2.4em;border-radius:14px;overflow:hidden;margin:.2em 0 1em}
+.seg span{background:var(--kb);color:var(--on-kb);display:grid;place-items:center;font-weight:800;font-size:.8em;min-width:0}
+.phases{list-style:none;margin:0;padding:0;display:grid;gap:.7em}
+.ph{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.8em 1.2em;align-items:center;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:.8em 1em}
+.min{font-family:var(--f-display);font-weight:600;font-size:1.8em;line-height:1;text-align:center;min-width:1.8em;color:var(--kb)}
+.min small{display:block;font-family:var(--f-body);font-weight:700;font-size:.38em;color:var(--muted)}
+.ph b{font-size:1.1em}
+.ph p{color:var(--muted);font-size:.92em}
+@media (max-width:620px){.ph{grid-template-columns:auto minmax(0,1fr)}.ph .btn{grid-column:1 / -1}}
+
+.qs{margin:0;padding-left:1.4em;display:grid;gap:.8em;font-size:1.2em}
+.qs li::marker{font-weight:800;color:var(--kb)}
+.tscroll{overflow-x:auto;margin-top:1em}
+table{border-collapse:collapse;width:100%;min-width:30em}
+th,td{border-bottom:2px solid var(--line);padding:.6em .8em;text-align:left;vertical-align:middle}
+th{font-size:.8em;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.c{text-align:center}
+input[type="radio"]{width:1.4em;height:1.4em;accent-color:var(--kb)}
+input[type="text"]{font:inherit;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:.35em .6em;width:100%;min-width:6em}
+.write{border-bottom:2px dashed var(--line);display:inline-block;min-width:5em}
+
+.qhead{display:flex;justify-content:space-between;gap:1em;font-weight:800;color:var(--muted);margin-bottom:.6em;font-size:.9em}
+.bar{height:.6em;border-radius:99px;background:var(--soft);overflow:hidden;margin-bottom:1em}
+.bar i{display:block;height:100%;background:var(--kb)}
+.qtext{font-family:var(--f-display);font-weight:500;font-size:1.6em;line-height:1.3;margin-bottom:.8em;text-wrap:balance}
+.opts{display:grid;gap:.7em;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr))}
+.opt{display:flex;gap:.8em;align-items:center;text-align:left;min-height:3.6em;padding:.6em 1em;border-radius:18px;border:2px solid var(--line);background:var(--surface);font-weight:700;font-size:1.1em}
+.opt:hover:not([disabled]){border-color:var(--kb)}
+.opt .L{flex:none;width:1.9em;height:1.9em;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:.9em}
+.opt[disabled]{cursor:default}
+.opt.ok{background:var(--ok-bg);border-color:var(--ok)}
+.opt.ok .L{background:var(--ok);color:var(--bg)}
+.opt.bad{background:var(--bad-bg);border-color:var(--bad)}
+.opt.bad .L{background:var(--bad);color:var(--bg)}
+.opt.dim{opacity:.6}
+.fb{margin-top:1em;border-radius:18px;padding:1em 1.2em;font-size:1.1em;display:grid;gap:.4em}
+.fb.ok{background:var(--ok-bg)} .fb.bad{background:var(--bad-bg)}
+.fb b{font-family:var(--f-display);font-size:1.2em}
+.result{text-align:center;padding:1em 0}
+.score{font-family:var(--f-display);font-weight:600;font-size:clamp(3.5em,12vw,7em);line-height:1;color:var(--kb)}
+
+.dock{
+  position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:2px solid var(--line);
+  padding:.7em max(16px, env(safe-area-inset-right,0px)) calc(.7em + env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left,0px));
+  display:flex;flex-wrap:wrap;gap:.5em 1.2em;align-items:center;justify-content:center;
+}
+.dock .tl{font-weight:800;color:var(--muted);min-width:0}
+.dock .tm{font-family:var(--f-display);font-weight:600;font-size:3em;line-height:1;font-variant-numeric:tabular-nums;min-width:4.2em;text-align:center}
+.dock .tm.end{color:var(--bad)}
+.dock .row{display:flex;flex-wrap:wrap;gap:.45em}
+footer{margin-top:2.2em;color:var(--muted);font-size:.8em;max-width:46em}
+.sec{margin-top:1.4em}
+.sec > h2{margin-bottom:.5em}
+/* ---------- seru: maskot, bintang, game ---------- */
+.stat{display:flex;flex-wrap:wrap;gap:.3em 1.2em;align-items:center;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:.5em 1em;margin-top:.8em;font-weight:800;font-size:.9em}
+.xpbar{flex:1 1 8em;min-width:6em;height:.7em;background:var(--soft);border-radius:99px;overflow:hidden;display:block}
+.xpbar i{display:block;height:100%;background:var(--star)}
+.sr{color:var(--line)}
+.sr.on{color:var(--star)}
+.stars{white-space:nowrap;letter-spacing:.05em}
+.kbcard .sr{color:var(--on-kb);opacity:.4}
+.kbcard .sr.on{color:var(--on-kb);opacity:1}
+.kbcard.plain .sr{color:var(--line);opacity:1}
+.kbhead .stars{font-size:1.5em}
+.toast{position:fixed;left:50%;top:calc(1em + env(safe-area-inset-top,0px));transform:translate(-50%,-250%);background:var(--ink);color:var(--bg);border-radius:99px;padding:.6em 1.3em;font-weight:800;z-index:60;transition:transform .25s;max-width:90vw;text-align:center;pointer-events:none}
+.toast.show{transform:translate(-50%,0)}
+.cf{position:fixed;width:.6em;height:.6em;border-radius:2px;pointer-events:none;z-index:50;animation:cf 1.3s ease-out forwards}
+@keyframes cf{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
+@keyframes pop{0%{transform:scale(.8)}60%{transform:scale(1.08)}100%{transform:scale(1)}}
+@keyframes shake{20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+.step .num{animation:pop .35s}
+.opt.ok{animation:pop .35s}
+.opt.bad{animation:shake .35s}
+
+.herogrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1em 2em;align-items:center}
+@media (max-width:760px){.herogrid{grid-template-columns:1fr}}
+.herom{display:flex;align-items:center;gap:1em;max-width:26em}
+.mascot{width:5em;height:5em;flex:none}
+.mascot.sm{width:3.4em;height:3.4em}
+.mascot.big{width:7em;height:7em}
+.herom .mascot{width:7em;height:7em}
+.bubble{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:.8em 1em;font-weight:700;font-size:.95em}
+.fb{display:flex;gap:1em;align-items:center}
+.result .mascot{margin:0 auto .4em;display:block}
+
+.ghud{font-weight:800;color:var(--muted);margin-bottom:.4em}
+.track{position:relative;height:3em;border-radius:99px;background:var(--soft);margin:.6em 0 1em;overflow:hidden}
+.zone{position:absolute;top:0;bottom:0;background:var(--ok);opacity:.85;border-radius:99px}
+.mark{position:absolute;top:.4em;width:2.2em;height:2.2em;margin-left:-1.1em;border-radius:50%;background:var(--kb);border:.2em solid var(--surface)}
+.gmsg{font-weight:800;font-size:1.15em;margin:.2em 0 .8em;min-height:1.5em}
+.bigbtn{font-size:1.6em;min-height:2.4em;padding:0 2em}
+.slots{list-style:none;display:grid;gap:.6em;margin:.8em 0 1em;padding:0}
+.slot{display:flex;gap:.8em;align-items:center;min-height:3.2em;border:2px dashed var(--line);border-radius:16px;padding:.4em .8em;font-weight:700}
+.slot.filled{border-style:solid;border-color:var(--ok);background:var(--ok-bg)}
+.sn{flex:none;width:1.9em;height:1.9em;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800}
+.cardsrow{display:grid;gap:.6em;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr))}
+.mgrid{display:grid;gap:.7em;grid-template-columns:repeat(auto-fit,minmax(min(100%,9em),1fr))}
+.mcard{min-height:5.5em;border-radius:18px;border:2px solid transparent;background:var(--kb);color:var(--on-kb);font-family:var(--f-display);font-weight:600;font-size:1.8em;display:grid;place-items:center;padding:.3em;text-align:center}
+.mcard.up{background:var(--surface);color:var(--ink);font-size:.95em;font-family:var(--f-body);font-weight:800;border-color:var(--kb)}
+.mcard.done{background:var(--ok-bg);border-color:var(--ok)}
+.mcard[disabled]{cursor:default}
+
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:1em}
+.team{background:var(--c);color:var(--on-kb);border-radius:22px;padding:1em 1.1em;display:grid;gap:.4em;text-align:center}
+.team.lead{outline:4px solid var(--ink);outline-offset:3px}
+.team input{background:transparent;color:inherit;border:0;border-bottom:2px solid currentColor;border-radius:0;text-align:center;font-family:var(--f-display);font-weight:600;font-size:1.3em;padding:.2em}
+.team input:focus-visible{outline:3px solid currentColor}
+.ts{font-family:var(--f-display);font-weight:600;font-size:clamp(3.5em,9vw,6em);line-height:1.05;font-variant-numeric:tabular-nums}
+.tb{display:flex;gap:.5em;justify-content:center;flex-wrap:wrap}
+.tb .btn{color:var(--ink)}
+/* ---------- tema berwarna ---------- */
+body{background-image:var(--pat);background-size:var(--patsize);background-position:var(--patpos)}
+.rainbow{height:.55em;border-radius:99px;margin-top:.7em;background:linear-gradient(90deg,var(--kb1),var(--kb2),var(--kb3),var(--kb4),var(--kb5))}
+@supports (background-clip:text) or (-webkit-background-clip:text){
+  .hero h1{background:linear-gradient(90deg,var(--kb1),var(--kb2),var(--kb3),var(--kb5));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+}
+#main .panel,.step,.ph{background:color-mix(in srgb,var(--kb) 6%,var(--surface))}
+.tab{background:color-mix(in srgb,var(--kb) 8%,var(--surface))}
+.tab[aria-selected="true"]{background:var(--kb)}
+.themebox{margin-top:.8em;background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:1em;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12em),1fr));gap:.7em}
+.tbtn{display:grid;gap:.4em;text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:16px;padding:.7em .8em;font-weight:800}
+.tbtn[aria-pressed="true"]{border-color:var(--ink);outline:3px solid var(--accent)}
+.tbtn .sw{display:flex;gap:.25em}
+.tbtn .sw i{width:1.4em;height:1.4em;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.18)}
+.tbtn small{font-weight:700;color:var(--muted)}
+button.herom{background:none;border:0;text-align:left;padding:0;color:inherit}
+.bubble{display:block}
+@keyframes hop{0%,100%{transform:translateY(0) rotate(0)}35%{transform:translateY(-.9em) rotate(-8deg)}65%{transform:translateY(-.2em) rotate(6deg)}}
+.hop .mascot{animation:hop .6s}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M10 26c14 2 26 10 30 28"/><path d="M54 22c-12 0-24 6-30 18"/><path d="M26 9c2 14 10 24 28 29"/></svg>
+      <div>E-Modul PJOK <span>Kelas 6 SD</span></div>
+    </div>
+    <div class="ctl" role="toolbar" aria-label="Pengaturan tampilan">
+      <button class="btn" data-a="font" data-v="-1" aria-label="Perkecil huruf">A−</button>
+      <button class="btn" data-a="font" data-v="1" aria-label="Perbesar huruf">A+</button>
+      <button class="btn" data-a="theme" id="themeBtn">Tema: Otomatis</button>
+      <button class="btn" data-a="snd" id="sndBtn">Suara: Hidup</button>
+      <button class="btn" data-a="dock">Timer</button>
+      <button class="btn" data-a="fs" id="fsBtn">Layar penuh</button>
+    </div>
+  </header>
+  <div id="themebox" class="themebox" hidden aria-label="Pilih tema"></div>
+  <div id="stat" class="stat" aria-live="polite"></div>
+  <nav id="nav" class="chips" aria-label="Navigasi modul"></nav>
+  <main id="main"></main>
+  <footer>Modul ini mengikuti elemen PJOK Fase C Kurikulum Merdeka. Samakan rumusan tujuan dan penilaian dengan Capaian Pembelajaran serta buku resmi yang dipakai sekolah Anda.</footer>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<div class="dock" id="dock" hidden>
+  <div class="tl" id="tLabel">Stopwatch</div>
+  <div class="tm" id="tTime" role="timer" aria-live="off">00:00.0</div>
+  <div class="row">
+    <button class="btn solid" data-a="tmain" id="tMain">Mulai</button>
+    <button class="btn" data-a="treset">Ulang</button>
+    <button class="btn" data-a="tmode" data-v="up">Stopwatch</button>
+    <button class="btn" data-a="tmode" data-v="down">Mundur 5 menit</button>
+    <button class="btn" data-a="tclose">Tutup</button>
+  </div>
+</div>
+
+<script>
+var ICON = {
+  1:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="M11 25c14 2 26 10 30 27"/><path d="M53 21c-12 0-24 6-30 18"/><path d="M25 10c2 14 10 24 27 28"/></svg>',
+  2:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><rect x="5" y="14" width="54" height="36" rx="18"/><rect x="14" y="22" width="36" height="20" rx="10"/><path d="M32 14v8M32 42v8"/></svg>',
+  3:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><rect x="5" y="46" width="54" height="9" rx="4"/><circle cx="24" cy="30" r="12"/><path d="M38 30h16M48 24l6 6-6 6"/></svg>',
+  4:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34h14l7-15 10 30 8-21 4 6h13"/></svg>',
+  5:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 22c-7-6-21-2-19 14 2 12 10 19 19 15 9 4 17-3 19-15 2-16-12-20-19-14z"/><path d="M32 22c0-6 2-10 8-13"/></svg>'
+};
+
+var KB = [
+{
+ id:1, short:"Voli Mini", title:"Permainan Bola Voli Mini", sub:"Passing bawah, passing atas, servis bawah, dan permainan 3 lawan 3",
+ tujuan:"Siswa mampu melakukan passing atas dan passing bawah, servis bawah, serta bermain permainan sederhana dengan aturan dan sikap sportif.",
+ pemantik:"Pernahkah kamu bermain voli? Apa yang membuat satu tim terlihat kompak?",
+ alat:["Bola voli mini atau bola ringan","Net rendah atau tali yang diturunkan","Kerucut penanda lapangan","Peluit"],
+ topics:[
+  {n:"Passing bawah", intro:"Bola diterima dengan kedua lengan lurus yang dirapatkan, di depan badan.", steps:[
+   {h:"Kuda-kuda", d:"Berdiri kaki selebar bahu, lutut ditekuk, badan condong sedikit ke depan."},
+   {h:"Posisi tangan", d:"Satukan kedua tangan: telapak tangan kiri dan kanan saling menggenggam, ibu jari sejajar."},
+   {h:"Lengan lurus", d:"Luruskan lengan, mata mengikuti bola."},
+   {h:"Pukul bola", d:"Pukul bola dengan bagian lengan bawah dekat pergelangan, dorong dengan kaki, bukan mengayun lengan."}]},
+  {n:"Passing atas", intro:"Bola diarahkan dengan ujung jari di atas dahi.", steps:[
+   {h:"Kuda-kuda", d:"Berdiri dengan satu kaki sedikit di depan, lutut lentur."},
+   {h:"Posisi tangan", d:"Angkat kedua tangan di atas dahi, jari membentuk segitiga atau jendela kecil."},
+   {h:"Dorong bola", d:"Saat bola datang, luruskan lutut dan siku, dorong bola ke atas dengan ujung jari."}]},
+  {n:"Servis bawah", intro:"Servis bawah dipakai untuk memulai permainan.", steps:[
+   {h:"Berdiri", d:"Berdiri menghadap net, kaki kiri di depan (bagi yang kidal, kaki kanan)."},
+   {h:"Pegang bola", d:"Pegang bola dengan tangan kiri di depan perut."},
+   {h:"Ayunkan", d:"Ayunkan tangan kanan dari belakang ke depan, pukul bola dengan telapak tangan atau kepalan."},
+   {h:"Arah bola", d:"Arahkan bola melewati net."}]},
+  {n:"Aturan sederhana", intro:"Aturan disederhanakan agar semua siswa ikut bermain.", steps:[
+   {h:"Regu", d:"Satu regu bermain 3–4 orang."},
+   {h:"Pantulan", d:"Bola boleh dipantulkan paling banyak tiga kali sebelum menyeberang net."},
+   {h:"Poin", d:"Poin diperoleh bila bola jatuh di lapangan lawan atau lawan melakukan kesalahan."}]}
+ ],
+ phases:[
+  {n:"Pembuka", d:"Berdoa, presensi, penjelasan tujuan, pemanasan statis dan dinamis", m:10},
+  {n:"Inti 1", d:"Peragaan guru, latihan passing bawah berpasangan (jarak 3 m)", m:15},
+  {n:"Inti 2", d:"Latihan passing atas berpasangan, lalu servis bawah ke dinding atau net", m:20},
+  {n:"Inti 3", d:"Permainan mini 3 lawan 3 dengan aturan modifikasi (net rendah, bola ringan)", m:15},
+  {n:"Penutup", d:"Pendinginan, refleksi singkat, penguatan sikap sportif", m:10}],
+ lkpd:["Tuliskan tiga langkah passing bawah dengan kata-katamu sendiri.","Lakukan 10 kali passing bawah berpasangan. Berapa kali bola terkontrol? Catat: ____ dari 10.","Sebutkan dua kesalahan yang sering terjadi saat servis bawah dan cara memperbaikinya.","Tuliskan satu contoh sikap sportif yang kamu lihat saat bermain."],
+ refleksi:["Gerakan yang sudah saya kuasai: ____","Gerakan yang masih perlu dilatih: ____","Bagaimana saya membantu teman satu tim hari ini: ____"],
+ quiz:[
+  {q:"Saat passing bawah, bagaimana posisi kedua lengan?", o:["Lurus dan dirapatkan","Ditekuk lebar ke samping","Diangkat di atas kepala","Dipisahkan selebar bahu"], a:0, e:"Kedua lengan lurus dan dirapatkan membentuk bidang yang rata untuk memantulkan bola."},
+  {q:"Pemain yang memukul dengan tangan kanan saat servis bawah berdiri dengan kaki ... di depan.", o:["kanan","kiri","kedua kaki sejajar","melompat"], a:1, e:"Kaki kiri di depan membuat ayunan tangan kanan lebih lancar."},
+  {q:"Berapa orang dalam satu regu pada permainan mini di modul ini?", o:["2 orang","3–4 orang","6 orang","11 orang"], a:1, e:"Regu kecil membuat setiap siswa lebih sering menyentuh bola."}
+ ]
+},
+{
+ id:2, short:"Atletik", title:"Atletik: Lari Estafet dan Lompat Jauh", sub:"Pergantian tongkat dan empat tahap lompat jauh gaya jongkok",
+ tujuan:"Siswa mampu melakukan lari estafet dengan pergantian tongkat yang benar dan lompat jauh gaya jongkok dengan awalan, tolakan, melayang, dan mendarat.",
+ pemantik:"Mengapa tim estafet yang pelarinya paling cepat belum tentu menang?",
+ alat:["Tongkat estafet","Kerucut penanda zona pergantian","Bak pasir dan papan tumpu","Meteran dan stopwatch"],
+ topics:[
+  {n:"Lari estafet", intro:"Satu regu terdiri dari 4 pelari yang membawa tongkat secara bergantian.", steps:[
+   {h:"Zona pergantian", d:"Pelari memegang tongkat di satu tangan; pergantian dilakukan di zona pergantian."},
+   {h:"Penerima bersiap", d:"Pelari penerima berdiri di awal zona, menoleh ke depan, dan mulai berlari ketika pelari pembawa mendekat."},
+   {h:"Serah terima", d:"Penerima mengulurkan tangan ke belakang dengan telapak terbuka; pemberi menaruh tongkat ke telapak tangan."},
+   {h:"Jangan dilempar", d:"Tongkat tidak boleh dilempar. Bila jatuh, pelari yang menjatuhkan harus mengambilnya."},
+   {h:"Tetap di lintasan", d:"Pelari yang sudah menyerahkan tongkat tetap di lintasannya sampai pelari lain lewat."}],
+   note:"Untuk SD, gunakan lintasan 4 × 25 m atau 4 × 40 m dan zona pergantian sekitar 10 m."},
+  {n:"Lompat jauh gaya jongkok", intro:"Empat tahap gerakan yang harus berurutan.", steps:[
+   {h:"Awalan", d:"Berlari 8–12 langkah dengan kecepatan meningkat menuju papan tumpu."},
+   {h:"Tolakan", d:"Menolak dengan satu kaki terkuat tepat pada papan tumpu, lutut kaki lain diangkat."},
+   {h:"Melayang", d:"Di udara tarik kedua lutut ke dada (posisi jongkok), badan condong ke depan."},
+   {h:"Mendarat", d:"Julurkan kedua kaki ke depan, tekuk lutut saat mendarat di bak pasir, lalu bergerak maju agar tidak jatuh ke belakang."}],
+   note:"Pastikan bak pasir sudah digemburkan dan tidak ada benda keras sebelum dipakai."}
+ ],
+ phases:[
+  {n:"Pembuka", d:"Doa, tujuan belajar, pemanasan berlari kecil, lompat-lompat, peregangan", m:10},
+  {n:"Inti 1", d:"Latihan awalan dan tolakan lompat jauh tanpa pendaratan", m:15},
+  {n:"Inti 2", d:"Lompat jauh penuh ke bak pasir, ukur jarak, catat hasil", m:20},
+  {n:"Inti 3", d:"Latihan pergantian tongkat berjalan, lalu berlari, lalu lomba estafet antar regu", m:15},
+  {n:"Penutup", d:"Pendinginan, refleksi, penguatan kerja sama", m:10}],
+ lkpd:["Urutkan empat tahap lompat jauh: mendarat, awalan, melayang, tolakan.","Catat tiga hasil lompatanmu dan tentukan hasil terbaik: ____ cm, ____ cm, ____ cm.","Mengapa pelari estafet tidak boleh melempar tongkat? Jelaskan dengan kalimatmu sendiri.","Apa yang membuat regumu cepat atau lambat saat pergantian tongkat?"],
+ refleksi:["Tahap lompat jauh yang paling sulit bagi saya: ____","Peran saya dalam regu estafet: ____","Satu hal yang akan saya perbaiki di pertemuan berikutnya: ____"],
+ quiz:[
+  {q:"Apa yang tidak boleh dilakukan pada tongkat estafet?", o:["Dipegang dengan satu tangan","Diserahkan di zona pergantian","Dilempar kepada pelari berikutnya","Diambil bila terjatuh"], a:2, e:"Tongkat harus diserahkan dari tangan ke tangan, bukan dilempar."},
+  {q:"Pada tahap melayang gaya jongkok, tubuh dalam posisi ...", o:["kedua kaki lurus ke belakang","kedua lutut ditarik ke dada","badan tegak lurus","kedua tangan di belakang kepala"], a:1, e:"Lutut ditarik ke dada, lalu kaki dijulurkan ke depan saat bersiap mendarat."},
+  {q:"Pelari penerima estafet menunggu di ...", o:["garis finis","tengah lintasan","awal zona pergantian","luar lintasan"], a:2, e:"Penerima berdiri di awal zona, menoleh ke depan, lalu mulai berlari saat pembawa mendekat."}
+ ]
+},
+{
+ id:3, short:"Senam Lantai", title:"Senam Lantai", sub:"Guling depan, guling belakang, sikap lilin, dan rangkaian gerak",
+ tujuan:"Siswa mampu melakukan guling depan, guling belakang, dan sikap lilin secara berurutan dengan aman.",
+ pemantik:"Mengapa gerakan berguling harus dilakukan di atas matras dan dengan bantuan teman?",
+ alat:["Matras yang rata dan tidak licin","Area bebas benda keras","Teman atau guru sebagai spotter"],
+ topics:[
+  {n:"Guling depan", intro:"Badan dibulatkan dan berguling lewat punggung.", steps:[
+   {h:"Mulai", d:"Mulai dari sikap jongkok, kedua telapak tangan menumpu di matras selebar bahu."},
+   {h:"Kepala", d:"Tundukkan kepala, dagu menempel dada, letakkan tengkuk (bukan kepala bagian atas) di matras."},
+   {h:"Berguling", d:"Dorong dengan kedua kaki, badan membulat seperti bola, berguling ke depan."},
+   {h:"Berdiri", d:"Setelah punggung menyentuh matras, tarik lutut ke dada dan berdiri kembali dengan sikap jongkok."}]},
+  {n:"Guling belakang", intro:"Gerakan berguling dengan arah ke belakang.", steps:[
+   {h:"Mulai", d:"Mulai dari sikap jongkok membelakangi arah gerak, kedua tangan di samping telinga dengan telapak menghadap ke atas."},
+   {h:"Duduk ke belakang", d:"Duduk ke belakang, dagu menempel dada, berguling ke belakang."},
+   {h:"Tekan matras", d:"Saat pinggul melewati kepala, tekan matras dengan kedua telapak tangan untuk membantu mengangkat badan."},
+   {h:"Berdiri", d:"Berdiri kembali dengan sikap jongkok."}]},
+  {n:"Sikap lilin", intro:"Badan lurus ke atas, ditopang kedua tangan.", steps:[
+   {h:"Berbaring", d:"Berbaring telentang, kedua tangan di samping badan."},
+   {h:"Angkat", d:"Angkat kedua kaki dan pinggul ke atas, topang punggung dengan kedua tangan."},
+   {h:"Tahan", d:"Luruskan badan dan kaki ke atas, tahan 5–10 hitungan."},
+   {h:"Turun", d:"Turunkan badan perlahan dengan terkontrol."}]},
+  {n:"Rangkaian gerak", intro:"Gabungkan semua gerakan menjadi satu rangkaian yang lancar.", steps:[
+   {h:"Gerakan pertama", d:"Guling depan."},
+   {h:"Gerakan kedua", d:"Berdiri dengan seimbang."},
+   {h:"Gerakan ketiga", d:"Guling belakang."},
+   {h:"Gerakan keempat", d:"Sikap lilin, tahan 5–10 hitungan."}]},
+  {n:"Keselamatan", intro:"Aturan ini berlaku sepanjang latihan senam lantai.", steps:[
+   {h:"Matras", d:"Gunakan matras yang rata dan tidak licin; jauhkan benda keras dari area latihan."},
+   {h:"Kepala dan leher", d:"Jangan menumpukan berat badan pada kepala atau leher."},
+   {h:"Spotter", d:"Guru atau teman memberi bantuan pada siswa yang masih ragu."},
+   {h:"Kondisi badan", d:"Siswa yang sedang sakit atau nyeri leher atau punggung tidak melakukan gerakan guling."}]}
+ ],
+ phases:[
+  {n:"Pembuka", d:"Doa, tujuan belajar, pemanasan fokus leher, bahu, pergelangan tangan, punggung", m:10},
+  {n:"Inti 1", d:"Latihan pendahuluan: sikap jongkok, gerakan membulat, berguling miring di matras", m:15},
+  {n:"Inti 2", d:"Guling depan dan guling belakang secara bertahap dengan bantuan teman", m:20},
+  {n:"Inti 3", d:"Sikap lilin dan merangkai gerakan menjadi satu urutan", m:15},
+  {n:"Penutup", d:"Pendinginan, refleksi, penegasan aturan keselamatan", m:10}],
+ lkpd:["Mengapa dagu harus menempel di dada saat guling depan?","Tuliskan urutan gerakan dalam rangkaian senam lantai yang kamu lakukan.","Saling menilai dengan temanmu: beri tanda pada kolom yang sesuai (tabel di bawah)."],
+ extra:"peer",
+ refleksi:["Gerakan yang membuat saya berani mencoba: ____","Bantuan yang saya butuhkan dari teman atau guru: ____","Cara saya menjaga keselamatan diri dan teman: ____"],
+ quiz:[
+  {q:"Bagian badan yang menyentuh matras saat guling depan adalah ...", o:["puncak kepala","dahi","tengkuk","dagu"], a:2, e:"Tengkuk menyentuh matras agar kepala dan leher terlindungi."},
+  {q:"Sikap lilin ditahan selama kira-kira ...", o:["1 hitungan","5–10 hitungan","30 hitungan","1 menit"], a:1, e:"Tahan 5–10 hitungan, lalu turun perlahan dengan terkontrol."},
+  {q:"Siswa yang nyeri leher sebaiknya ...", o:["tetap melakukan guling pelan-pelan","tidak melakukan gerakan guling","berguling tanpa matras","dibantu dua teman lalu tetap berguling"], a:1, e:"Gerakan guling membebani leher, jadi siswa yang nyeri tidak melakukannya."}
+ ]
+},
+{
+ id:4, short:"Kebugaran", title:"Kebugaran Jasmani", sub:"Komponen kebugaran dan tes sederhana yang bisa dicatat",
+ tujuan:"Siswa mampu menjelaskan komponen kebugaran jasmani dan melakukan tes sederhana serta mencatat hasilnya.",
+ pemantik:"Setelah berlari 5 menit, siapa yang cepat lelah dan siapa yang masih kuat? Apa penyebabnya?",
+ alat:["Stopwatch","Meteran","Kerucut","Lembar catatan hasil tes"],
+ topics:[
+  {n:"Komponen kebugaran", intro:"Kebugaran jasmani adalah kemampuan tubuh melakukan aktivitas sehari-hari dengan baik tanpa mudah lelah.", steps:[
+   {h:"Daya tahan jantung-paru", d:"Kemampuan jantung dan paru bekerja lama. Contoh: lari 600 m, jalan cepat, bersepeda."},
+   {h:"Kekuatan otot", d:"Tenaga maksimal otot sekali kerja. Contoh: push-up, gantung siku tekuk."},
+   {h:"Daya tahan otot", d:"Otot bekerja berulang tanpa cepat lelah. Contoh: sit-up 30 detik."},
+   {h:"Kelentukan", d:"Keluasan gerak sendi. Contoh: peregangan duduk selonjor."},
+   {h:"Kecepatan", d:"Menempuh jarak dalam waktu singkat. Contoh: lari 40 m."},
+   {h:"Kelincahan", d:"Mengubah arah dengan cepat. Contoh: lari zig-zag di antara kerucut."},
+   {h:"Daya ledak", d:"Tenaga besar dalam waktu singkat. Contoh: loncat tegak."},
+   {h:"Keseimbangan", d:"Menjaga posisi tubuh. Contoh: berdiri satu kaki."}]},
+  {n:"Manfaat dan prinsip", intro:"Mengapa dan bagaimana kita berlatih.", steps:[
+   {h:"Manfaat", d:"Badan sehat, tidak mudah sakit, lebih fokus belajar, dan tidur lebih nyenyak."},
+   {h:"Mulai ringan", d:"Mulai dari latihan ringan, lalu naikkan bertahap."},
+   {h:"Rutin", d:"Berlatih rutin 3 kali seminggu."},
+   {h:"Awal dan akhir", d:"Selalu diawali pemanasan dan diakhiri pendinginan."}]},
+  {n:"Tes sederhana", intro:"Pilih beberapa item sesuai waktu dan alat. Dilakukan berpasangan: satu siswa tes, satu siswa mencatat.", steps:[
+   {h:"Lari 40 m", d:"Catat waktu dengan stopwatch."},
+   {h:"Loncat tegak", d:"Catat selisih tinggi jangkauan, tiga percobaan, ambil yang terbaik."},
+   {h:"Sit-up 30 detik", d:"Hitung jumlah gerakan yang benar."},
+   {h:"Gantung siku tekuk atau push-up modifikasi", d:"Catat jumlah atau lamanya."},
+   {h:"Lari 600 m", d:"Catat waktu tempuh."}],
+   note:"Bandingkan hasil dengan tabel norma Tes Kebugaran Jasmani Indonesia (TKJI) usia 10–12 tahun yang dipakai sekolah. Tombol Timer di atas dapat dipakai sebagai stopwatch."}
+ ],
+ phases:[
+  {n:"Pembuka", d:"Doa, tujuan belajar, pemanasan, tanya jawab tentang aktivitas fisik harian", m:10},
+  {n:"Inti 1", d:"Penjelasan komponen kebugaran dan peragaan cara tes", m:15},
+  {n:"Inti 2", d:"Pelaksanaan tes berpasangan: satu siswa tes, satu siswa mencatat", m:30},
+  {n:"Penutup", d:"Pendinginan, mengisi lembar hasil tes, refleksi", m:15}],
+ lkpd:["Isi tabel hasil tesmu di bawah ini.","Komponen kebugaran mana yang paling baik pada dirimu?","Komponen mana yang ingin kamu tingkatkan, dan latihan apa yang akan kamu lakukan?","Buat rencana latihan satu minggu dengan 3 hari latihan."],
+ extra:"tes",
+ refleksi:["Hal baru yang saya pelajari tentang tubuh saya: ____","Target kebugaran saya bulan ini: ____"],
+ quiz:[
+  {q:"Loncat tegak mengukur komponen ...", o:["kelentukan","daya ledak","keseimbangan","daya tahan jantung-paru"], a:1, e:"Loncat tegak butuh tenaga besar dalam waktu singkat, yaitu daya ledak."},
+  {q:"Lari zig-zag di antara kerucut melatih ...", o:["kelincahan","kekuatan otot","kelentukan","komposisi makanan"], a:0, e:"Berubah arah dengan cepat adalah ciri kelincahan."},
+  {q:"Latihan kebugaran yang rutin dilakukan kira-kira berapa kali seminggu?", o:["1 kali","2 kali sebulan","3 kali","setiap jam"], a:2, e:"Tiga kali seminggu, dimulai ringan dan naik bertahap."}
+ ]
+},
+{
+ id:5, short:"Hidup Sehat", title:"Pola Hidup Sehat", sub:"Gizi seimbang, kebersihan diri, istirahat, dan bergerak aktif",
+ tujuan:"Siswa mampu menjelaskan gizi seimbang, kebersihan diri, dan istirahat, lalu menyusun jadwal hidup sehat satu minggu.",
+ pemantik:"Apa sarapanmu hari ini? Apakah sudah ada makanan pokok, lauk, sayur, dan buah?",
+ alat:["Karton dan spidol untuk poster","Sabun dan air mengalir untuk praktik cuci tangan","Lembar menu makan sehari-hari"],
+ topics:[
+  {n:"Gizi seimbang", intro:"Piring makan sehat berisi makanan pokok, lauk-pauk, sayur, dan buah dengan porsi seimbang.", steps:[
+   {h:"Makanan pokok", d:"Sumber tenaga. Contoh: nasi, jagung, singkong, kentang."},
+   {h:"Lauk-pauk", d:"Membangun dan memperbaiki tubuh. Contoh: telur, ikan, tempe, tahu, ayam."},
+   {h:"Sayur", d:"Menjaga daya tahan tubuh dan pencernaan. Contoh: bayam, kangkung, wortel."},
+   {h:"Buah", d:"Sumber vitamin dan serat. Contoh: pisang, pepaya, jeruk."},
+   {h:"Air putih", d:"Menjaga cairan tubuh. Minum cukup sepanjang hari, terutama setelah berolahraga."}]},
+  {n:"Kebersihan diri", intro:"Kebersihan diri dan lingkungan menjaga kita dari penyakit.", steps:[
+   {h:"Cuci tangan", d:"Mencuci tangan dengan sabun sebelum makan dan sesudah dari kamar mandi."},
+   {h:"Mandi dan gigi", d:"Mandi dua kali sehari, menyikat gigi pagi dan sebelum tidur."},
+   {h:"Pakaian dan kuku", d:"Mengganti pakaian olahraga yang berkeringat dan menjaga kuku tetap pendek."},
+   {h:"Lingkungan", d:"Membuang sampah pada tempatnya dan menjaga kebersihan kelas."}]},
+  {n:"Istirahat dan bergerak", intro:"Tubuh perlu istirahat dan juga perlu bergerak.", steps:[
+   {h:"Tidur cukup", d:"Tidur cukup setiap malam."},
+   {h:"Waktu layar", d:"Kurangi waktu layar yang terlalu lama."},
+   {h:"Aktif bergerak", d:"Bergerak aktif setiap hari, misalnya bermain di luar atau berjalan kaki ke sekolah."}]},
+  {n:"Yang perlu dihindari", intro:"Kebiasaan ini membuat tubuh mudah sakit.", steps:[
+   {h:"Terlalu manis", d:"Terlalu sering makan makanan manis dan gorengan."},
+   {h:"Jajan", d:"Jajan yang tidak bersih."},
+   {h:"Begadang", d:"Begadang sehingga tubuh kurang istirahat."},
+   {h:"Menunda", d:"Menunda mandi dan cuci tangan."}]}
+ ],
+ phases:[
+  {n:"Pembuka", d:"Doa, tujuan belajar, tanya jawab: apa sarapanmu hari ini?", m:10},
+  {n:"Inti 1", d:"Penjelasan gizi seimbang dan diskusi piring makan sehat", m:20},
+  {n:"Inti 2", d:"Praktik cuci tangan enam langkah dan membuat poster pola hidup sehat berkelompok", m:25},
+  {n:"Penutup", d:"Presentasi singkat poster, refleksi, komitmen satu kebiasaan sehat", m:15}],
+ lkpd:["Tulis menu makan sehari-harimu kemarin, lalu kelompokkan ke dalam pokok, lauk, sayur, dan buah. Apa yang masih kurang?","Susun jadwal sehat satu minggu: waktu tidur, olahraga, dan sarapan.","Sebutkan dua kebiasaan buruk yang perlu kamu ubah dan cara mengubahnya."],
+ refleksi:["Kebiasaan sehat yang sudah saya lakukan: ____","Kebiasaan sehat yang akan saya mulai minggu ini: ____"],
+ quiz:[
+  {q:"Fungsi utama lauk-pauk bagi tubuh adalah ...", o:["sumber tenaga utama","membangun dan memperbaiki tubuh","pengganti air minum","pengganti tidur"], a:1, e:"Lauk-pauk seperti telur, ikan, dan tempe membangun dan memperbaiki tubuh."},
+  {q:"Kapan kita wajib mencuci tangan dengan sabun?", o:["hanya saat tangan terlihat kotor","sebelum makan dan sesudah dari kamar mandi","hanya sebelum tidur","hanya saat hari Senin"], a:1, e:"Dua waktu ini paling penting untuk mencegah penyakit."},
+  {q:"Sayur dan buah banyak mengandung ...", o:["vitamin dan serat","gula tambahan saja","minyak goreng","garam"], a:0, e:"Vitamin menjaga daya tahan tubuh dan serat membantu pencernaan."}
+ ]
+}
+];
+
+var FINAL = [
+ {q:"Pada passing bawah, bola dipukul dengan bagian ...", o:["ujung jari","lengan bawah dekat pergelangan","siku","telapak kaki"], a:1, e:"Lengan bawah dekat pergelangan memantulkan bola dengan stabil."},
+ {q:"Dalam bola voli mini pada modul ini, bola boleh dipantulkan paling banyak ... kali sebelum menyeberang net.", o:["1","2","3","5"], a:2, e:"Aturan sederhana: tiga pantulan."},
+ {q:"Urutan tahap lompat jauh yang benar adalah ...", o:["awalan, tolakan, melayang, mendarat","tolakan, awalan, melayang, mendarat","awalan, melayang, tolakan, mendarat","mendarat, awalan, tolakan, melayang"], a:0, e:"Awalan, tolakan, melayang, lalu mendarat."},
+ {q:"Pergantian tongkat pada lari estafet dilakukan di ...", o:["sepanjang lintasan","zona pergantian","garis start","garis finis"], a:1, e:"Pergantian sah bila dilakukan di dalam zona pergantian."},
+ {q:"Agar guling depan aman, dagu harus ...", o:["menjauh dari dada","menempel dada","menghadap atas","diangkat tinggi"], a:1, e:"Dagu menempel dada melindungi leher dan membantu badan membulat."},
+ {q:"Lari 40 m digunakan untuk mengukur ...", o:["kelentukan","kecepatan","keseimbangan","kekuatan"], a:1, e:"Menempuh jarak pendek dalam waktu singkat adalah kecepatan."},
+ {q:"Sit-up 30 detik terutama mengukur ...", o:["daya tahan otot","kelentukan","kecepatan","keseimbangan"], a:0, e:"Otot perut bekerja berulang selama 30 detik."},
+ {q:"Makanan yang termasuk sumber tenaga adalah ...", o:["nasi","bayam","telur","jeruk"], a:0, e:"Nasi adalah makanan pokok, sumber tenaga."},
+ {q:"Kegiatan yang dilakukan sebelum olahraga untuk mencegah cedera adalah ...", o:["pendinginan","pemanasan","makan banyak","tidur siang"], a:1, e:"Pemanasan menyiapkan otot dan sendi."},
+ {q:"Contoh sikap sportif adalah ...", o:["memprotes wasit dengan keras","mengakui kekalahan dan menyalami lawan","mengejek lawan yang melakukan kesalahan","berbuat curang agar menang"], a:1, e:"Sportif berarti jujur, menghargai lawan, dan menerima hasil."}
+];
+
+var RUBRIK = [
+ ["Bola voli mini","Passing bawah, passing atas, servis bawah","Ketiganya benar dan terkontrol","Dua benar","Satu benar","Belum benar"],
+ ["Atletik","Lompat jauh dan pergantian tongkat estafet","Gerak benar dan lancar","Ada 1–2 kesalahan kecil","Banyak kesalahan","Belum bisa tanpa bantuan"],
+ ["Senam lantai","Guling depan, guling belakang, sikap lilin","Rangkaian lancar dan aman","Satu gerakan kurang tepat","Dua gerakan kurang tepat","Perlu bantuan penuh"],
+ ["Sikap sportif","Jujur, menghargai lawan dan wasit","Selalu","Sering","Kadang-kadang","Jarang"],
+ ["Kerja sama","Membantu tim dan mengikuti peran","Selalu","Sering","Kadang-kadang","Jarang"],
+ ["Disiplin","Memakai pakaian olahraga, tepat waktu, mengikuti aturan keselamatan","Selalu","Sering","Kadang-kadang","Jarang"]
+];
+
+/* ---------- state ---------- */
+var S = {view:"home", tab:"tujuan", topic:0, step:0};
+var Q = {};
+var SIZES = [0.85,1,1.2,1.4,1.7], sizeIdx = 1;
+var $ = function(id){ return document.getElementById(id); };
+
+function store(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+function load(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+
+var OKS = ["Mantap!","Keren banget!","Juara!","Tepat sekali!","Gesit!","Hebat!"];
+var BADS = ["Hampir!","Ayo coba lagi!","Semangat!","Tenang, belajar lagi ya."];
+var FUN = [
+  "Minum air putih setelah olahraga ya!",
+  "Pemanasan dulu supaya otot tidak kaget.",
+  "Tidur cukup bikin badan kuat dan otak segar.",
+  "Ayo kumpulkan semua bintang bersamaku!",
+  "Cuci tangan dulu sebelum makan, ya.",
+  "Kerja sama tim itu lebih seru daripada main sendiri.",
+  "Aku Amar, dan aku siap berlari!"
+];
+var SW0 = ["#EEF7FF","#C94A08","#D1175A","#2358D6","#10803F","#7C3AED"];
+var THEMES = [
+  {k:"auto", n:"Otomatis", skin:"bola", sw:SW0},
+  {k:"ceria", n:"Ceria", skin:"bola", sw:SW0},
+  {k:"permen", n:"Permen", skin:"kucing", sw:["#FFEFF6","#D6246E","#7B3FE4","#0B7F8E","#C25400","#2B7F00"]},
+  {k:"samudra", n:"Samudra", skin:"paus", sw:["#E2F5FA","#CC3F22","#0069B5","#00767F","#5B3FC4","#B8155A"]},
+  {k:"hutan", n:"Hutan", skin:"dino", sw:["#E9F4D8","#BA5508","#A12A2A","#2A66AD","#3F7A0B","#77399A"]},
+  {k:"pelangi", n:"Pelangi", skin:"unicorn", sw:["#FFF4CC","#D92B1A","#B85F00","#1A7F3A","#1D5FD0","#8226D9"]},
+  {k:"roket", n:"Roket", skin:"robot", sw:["#0B0B2B","#FF8A4C","#FF5FA2","#62B0FF","#5BF0A0","#C49BFF"]},
+  {k:"malam", n:"Malam", skin:"bola", sw:["#0D1A1D","#FF9356","#FF7F9F","#86AEFF","#62D492","#BE9BF2"]}
+];
+var themeKey = "auto", funI = 0;
+var SKINNAME = {bola:"Amar si Bola", kucing:"Amar si Kucing", paus:"Amar si Paus", dino:"Amar si Dino", unicorn:"Amar si Kuda Pelangi", robot:"Amar si Robot"};
+
+function curTheme(){ var i; for(i=0;i<THEMES.length;i++) if(THEMES[i].k===themeKey) return THEMES[i]; return THEMES[0]; }
+function curSkin(){ return curTheme().skin; }
+function applyTheme(){
+  var r = document.documentElement;
+  if(themeKey==="auto") r.removeAttribute("data-theme"); else r.setAttribute("data-theme", themeKey);
+  var b = $("themeBtn"); if(b) b.textContent = "Tema: " + curTheme().n;
+}
+function drawThemeBox(){
+  var box = $("themebox"); if(!box) return;
+  box.innerHTML = THEMES.map(function(t){
+    return '<button class="tbtn" data-a="settheme" data-v="'+t.k+'" aria-pressed="'+(t.k===themeKey)+'"><span class="sw">'+
+      t.sw.map(function(c){ return '<i style="background:'+c+'"></i>'; }).join("")+'</span><span>'+t.n+'</span><small>'+SKINNAME[t.skin]+'</small></button>';
+  }).join("");
+}
+function setTheme(k){
+  themeKey = k; store("pjok-theme2", k);
+  applyTheme(); drawThemeBox(); render();
+  sfx("star"); burst(innerWidth/2, innerHeight/4, 44);
+  toast("Tema: " + curTheme().n);
+}
+function talk(){
+  var b = $("bub"), h = $("herom");
+  funI = (funI + 1) % FUN.length;
+  if(b) b.textContent = FUN[funI];
+  if(h){ h.classList.remove("hop"); void h.offsetWidth; h.classList.add("hop"); }
+  sfx("ok");
+}
+
+/* ---------- progres, poin, bintang, suara ---------- */
+var P = {xp:0, snd:true, fin:0, k:{}};
+var R = [{n:"Regu A",s:0},{n:"Regu B",s:0},{n:"Regu C",s:0},{n:"Regu D",s:0}];
+var RESET = false, toastT = null, AC = null;
+try{ var _p = JSON.parse(load("pjok-p") || "null"); if(_p && _p.k) P = _p; }catch(e){}
+try{ var _r = JSON.parse(load("pjok-regu") || "null"); if(_r && _r.length===4) R = _r; }catch(e){}
+var LEVELS = [[0,"Pemula"],[40,"Atlet Muda"],[100,"Atlet Andalan"],[180,"Juara Kelas"],[280,"Juara Sekolah"]];
+
+function save(){ store("pjok-p", JSON.stringify(P)); }
+function saveR(){ store("pjok-regu", JSON.stringify(R)); }
+function kp(id){ return P.k[id] || (P.k[id] = {r:[], q:0, g:0}); }
+function stars(id){
+  var k = kp(id), kb = KB[id-1];
+  return (k.r.length >= kb.topics.length ? 1 : 0) + (k.q >= 2 ? 1 : 0) + (k.g ? 1 : 0);
+}
+function totalStars(){ var t = 0, i; for(i=1;i<=5;i++) t += stars(i); return t; }
+function levelIdx(){ var li = 0, i; for(i=0;i<LEVELS.length;i++) if(P.xp >= LEVELS[i][0]) li = i; return li; }
+function starsHTML(id){
+  var n = stars(id), h = "", i;
+  for(i=0;i<3;i++) h += '<span class="sr'+(i<n?' on':'')+'">★</span>';
+  return '<span class="stars" role="img" aria-label="'+n+' dari 3 bintang">'+h+'</span>';
+}
+function drawStat(){
+  var el = $("stat"); if(!el) return;
+  var li = levelIdx(), lo = LEVELS[li][0], hi = LEVELS[li+1] ? LEVELS[li+1][0] : null;
+  var pct = hi===null ? 100 : Math.round((P.xp-lo)/(hi-lo)*100);
+  el.innerHTML = '<span>Level: '+LEVELS[li][1]+'</span><span class="st"><span class="sr on">★</span> '+totalStars()+' / 15</span><span>'+P.xp+' poin</span>'+
+    '<span class="xpbar" role="img" aria-label="Menuju level berikutnya '+pct+' persen"><i style="width:'+pct+'%"></i></span>';
+}
+function addXp(n){
+  var before = levelIdx();
+  P.xp += n; save(); drawStat();
+  if(levelIdx() > before){ toast("Naik level: "+LEVELS[levelIdx()][1]+"!"); sfx("win"); burst(innerWidth/2, innerHeight/3, 60); }
+}
+function sndLabel(){ var b = $("sndBtn"); if(b) b.textContent = "Suara: " + (P.snd ? "Hidup" : "Mati"); }
+
+function sfx(kind){
+  if(!P.snd) return;
+  try{
+    var C = window.AudioContext || window.webkitAudioContext; if(!C) return;
+    if(!AC) AC = new C();
+    var n = AC.currentTime;
+    var b = function(f, d, l, ty){
+      var o = AC.createOscillator(), g = AC.createGain();
+      o.type = ty || "sine"; o.frequency.value = f; o.connect(g); g.connect(AC.destination);
+      g.gain.setValueAtTime(0.16, n+d); g.gain.exponentialRampToValueAtTime(0.001, n+d+l);
+      o.start(n+d); o.stop(n+d+l+0.02);
+    };
+    if(kind==="ok"){ b(660,0,0.12); b(880,0.1,0.18); }
+    else if(kind==="bad"){ b(220,0,0.25,"triangle"); }
+    else if(kind==="tap"){ b(520,0,0.05); }
+    else if(kind==="star"){ b(988,0,0.1); b(1319,0.1,0.3); }
+    else if(kind==="win"){ [523,659,784,1047].forEach(function(f,i){ b(f,i*0.12,0.25); }); }
+  }catch(e){}
+}
+
+function toast(msg){
+  var t = $("toast"); if(!t) return;
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastT);
+  toastT = setTimeout(function(){ t.classList.remove("show"); }, 1900);
+}
+
+function burst(x, y, n){
+  if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var cols = ["--kb1","--kb2","--kb3","--kb4","--kb5"], i;
+  n = n || 36;
+  for(i=0;i<n;i++){
+    var s = document.createElement("span"), a = Math.random()*Math.PI*2, d = 90 + Math.random()*200;
+    s.className = "cf";
+    s.style.left = x+"px"; s.style.top = y+"px";
+    s.style.background = "var("+cols[i%5]+")";
+    s.style.setProperty("--dx", Math.cos(a)*d+"px");
+    s.style.setProperty("--dy", (Math.sin(a)*d-40)+"px");
+    s.style.setProperty("--r", (Math.random()*720-360)+"deg");
+    document.body.appendChild(s);
+    setTimeout((function(el){ return function(){ el.remove(); }; })(s), 1400);
+  }
+}
+
+function mascot(mood, cls){
+  var skin = curSkin(), ink = "#10262B", on = "var(--on-kb)";
+  var mouth = mood==="sad" ? '<path d="M24 45q8-7 16 0" fill="none" stroke="'+on+'" stroke-width="3" stroke-linecap="round"/>'
+    : mood==="cheer" ? '<path d="M22 40q10 15 20 0z" fill="'+on+'"/>'
+    : '<path d="M23 41q9 9 18 0" fill="none" stroke="'+on+'" stroke-width="3" stroke-linecap="round"/>';
+  var brow = mood==="sad" ? '<path d="M19 24l9 4M45 24l-9 4" stroke="'+ink+'" stroke-width="3" stroke-linecap="round"/>' : '';
+  var back = "", body = "", top = "";
+  if(skin==="kucing"){
+    back = '<path d="M9 26L11 3l17 13zM55 26L53 3 36 16z" fill="var(--kb1)"/><path d="M14 17l1-8 7 5zM50 17l-1-8-7 5z" fill="#FFC1D9"/>';
+    body = '<circle cx="32" cy="34" r="27" fill="var(--kb1)"/>';
+    top = '<path d="M3 36h11M3 43l10-3M61 36H50M61 43l-10-3" stroke="'+on+'" stroke-width="2" stroke-linecap="round"/>';
+  }else if(skin==="paus"){
+    back = '<path d="M32 9q-4-5 0-9q4 4 0 9zM21 12q-4-4 0-8q4 4 0 8zM43 12q-4-4 0-8q4 4 0 8z" fill="#8FE0FF"/>';
+    body = '<circle cx="32" cy="36" r="26" fill="var(--kb3)"/>';
+    top = '<path d="M8 44q6 6 12 0" fill="none" stroke="'+on+'" stroke-width="2" stroke-linecap="round" opacity=".5"/>';
+  }else if(skin==="dino"){
+    back = '<path d="M17 14l5-11 5 11zM29 9l5-11 5 11zM41 14l5-11 5 11z" fill="var(--kb5)"/>';
+    body = '<circle cx="32" cy="35" r="27" fill="var(--kb4)"/>';
+    top = '<circle cx="12" cy="41" r="4" fill="#fff" opacity=".35"/><circle cx="52" cy="41" r="4" fill="#fff" opacity=".35"/>';
+  }else if(skin==="unicorn"){
+    back = '<path d="M32 0l-6 15h12z" fill="#FFD84D"/>';
+    body = '<circle cx="32" cy="34" r="28" fill="var(--kb5)"/>';
+    top = '<path d="M6 24q26-12 52 0" fill="none" stroke="var(--kb1)" stroke-width="3"/><path d="M7 27q25-11 50 0" fill="none" stroke="var(--kb2)" stroke-width="3"/><path d="M8 30q24-10 48 0" fill="none" stroke="var(--kb4)" stroke-width="3"/>';
+  }else if(skin==="robot"){
+    back = '<path d="M32 9V3" stroke="var(--kb2)" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="3" r="3.5" fill="var(--kb2)"/><rect x="0" y="28" width="7" height="15" rx="3" fill="var(--kb5)"/><rect x="57" y="28" width="7" height="15" rx="3" fill="var(--kb5)"/>';
+    body = '<rect x="5" y="9" width="54" height="52" rx="15" fill="var(--kb3)"/>';
+    top = '';
+  }else{
+    body = '<circle cx="32" cy="32" r="29" fill="var(--kb1)"/>';
+    top = '<path d="M6 22q26-12 52 0" fill="none" stroke="var(--kb3)" stroke-width="7" stroke-linecap="round"/>';
+  }
+  return '<svg class="mascot '+(cls||'')+'" viewBox="0 0 64 64" aria-hidden="true">'+back+body+top+
+    '<circle cx="23" cy="31" r="6" fill="#fff" stroke="'+ink+'" stroke-width="1.5"/><circle cx="41" cy="31" r="6" fill="#fff" stroke="'+ink+'" stroke-width="1.5"/>'+
+    '<circle cx="24" cy="32" r="3" fill="'+ink+'"/><circle cx="40" cy="32" r="3" fill="'+ink+'"/>'+brow+mouth+'</svg>';
+}
+
+function markRead(kbid, ti){
+  var k = kp(kbid);
+  if(k.r.indexOf(ti) >= 0) return;
+  k.r.push(ti); save();
+  if(k.r.length >= KB[kbid-1].topics.length){ toast("Semua materi selesai! Bintang baru"); sfx("star"); burst(innerWidth/2, innerHeight/3, 50); }
+  else { toast("Materi selesai! +5 poin"); sfx("ok"); }
+  addXp(5);
+}
+function checkRead(){
+  if(typeof S.view !== "number") return;
+  var tp = KB[S.view-1].topics[S.topic];
+  if(S.step === tp.steps.length-1) markRead(S.view, S.topic);
+}
+
+function quizDone(key, st, list){
+  if(key !== "akhir"){
+    var kd = kp(+key.slice(2)), had = kd.q >= 2;
+    if(st.score > kd.q) kd.q = st.score;
+    if(!had && kd.q >= 2){ toast("Bintang kuis!"); sfx("star"); }
+  }else if(st.score > (P.fin||0)){ P.fin = st.score; }
+  if(st.score === list.length){ sfx("win"); burst(innerWidth/2, innerHeight/3, 60); }
+  save(); drawStat();
+}
+
+function shuffle(n){
+  var a = [], i, j, t;
+  for(i=0;i<n;i++) a.push(i);
+  for(i=n-1;i>0;i--){ j = Math.floor(Math.random()*(i+1)); t=a[i]; a[i]=a[j]; a[j]=t; }
+  return a;
+}
+
+/* ---------- views ---------- */
+function home(){
+  var cards = KB.map(function(k){
+    var total = k.phases.reduce(function(s,p){ return s + p.m; }, 0);
+    return '<button class="kbcard" style="--c:var(--kb'+k.id+')" data-a="go" data-v="'+k.id+'">'+ICON[k.id]+
+      '<span class="no">Kegiatan Belajar '+k.id+'</span><h2>'+k.short+'</h2><p>'+k.sub+'</p>'+
+      '<span class="meta">'+starsHTML(k.id)+' · '+total+' menit</span></button>';
+  }).join("");
+  cards += '<button class="kbcard plain" data-a="go" data-v="akhir"><span class="no">Latihan</span><h2>Kuis Akhir</h2><p>10 soal dari seluruh materi. Jawaban diacak.</p><span class="meta">Rekor: '+(P.fin||0)+' dari 10</span></button>';
+  cards += '<button class="kbcard plain" data-a="go" data-v="regu"><span class="no">Lomba kelas</span><h2>Skor Regu</h2><p>Papan skor besar untuk empat regu.</p><span class="meta">Tambah poin dengan satu ketukan</span></button>';
+  cards += '<button class="kbcard plain" data-a="go" data-v="guru"><span class="no">Untuk guru</span><h2>Panduan Guru</h2><p>Alokasi waktu, rubrik, soal uraian, dan cara menghitung nilai.</p><span class="meta">Penilaian sikap dan keterampilan</span></button>';
+  var ts = totalStars();
+  var say = ts===0 ? "Halo, aku Amar! Pilih satu kegiatan belajar, lalu kumpulkan bintang bersamaku. Ketuk aku untuk tips."
+    : ts>=15 ? "Luar biasa! Semua bintang sudah kamu kumpulkan."
+    : "Kamu sudah punya "+ts+" bintang. Ayo cari bintang berikutnya!";
+  return '<section class="hero"><svg viewBox="0 0 400 200" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M-10 190C80 20 320 20 410 190"/><path d="M10 190C95 50 305 50 390 190"/><path d="M30 190C110 80 290 80 370 190"/><path d="M50 190C125 110 275 110 350 190"/></svg>'+
+    '<div class="herogrid"><div><p class="eyebrow">Fase C · Kurikulum Merdeka</p><h1>E-Modul PJOK Kelas 6</h1>'+
+    '<p class="lead">Belajar gerak, main game, dan kumpulkan bintang di setiap kegiatan belajar.</p></div>'+
+    '<button class="herom" id="herom" data-a="talk" aria-label="Ketuk Amar untuk mendengar tips">'+mascot(ts>=15?"cheer":"happy")+'<span class="bubble" id="bub">'+say+'</span></button></div><div class="rainbow" aria-hidden="true"></div></section>'+
+    '<div class="grid">'+cards+'</div>'+
+    '<section class="panel safety" style="--kb:var(--kb2)"><div><h2>Rambu keselamatan</h2><p class="sub" style="margin:.4em 0 0">Bacakan bersama sebelum praktik.</p></div><ul>'+
+    '<li>Pakai pakaian olahraga dan sepatu yang sesuai.</li>'+
+    '<li>Lakukan pemanasan minimal 10 menit sebelum inti kegiatan.</li>'+
+    '<li>Berhenti dan lapor guru bila pusing, nyeri, atau sesak.</li>'+
+    '<li>Bawa air minum sendiri dan minum secukupnya.</li></ul></section>'+
+    '<p style="margin-top:1.4em"><button class="btn sm" id="resetBtn" data-a="reset">Mulai dari awal</button></p>';
+}
+
+function kbView(k){
+  var tabs = [["tujuan","Tujuan"],["materi","Materi"],["game","Game"],["praktik","Praktik"],["lkpd","LKPD"],["kuis","Kuis"]];
+  var h = '<div class="kbhead"><span class="badge">KB '+k.id+'</span><h1>'+k.title+'</h1>'+starsHTML(k.id)+'</div><p class="sub">'+k.sub+'</p>';
+  h += '<div class="tabs" role="tablist">'+tabs.map(function(t){
+    return '<button class="tab" role="tab" aria-selected="'+(S.tab===t[0])+'" data-a="tab" data-v="'+t[0]+'">'+t[1]+'</button>';
+  }).join("")+'</div>';
+  if(S.tab==="tujuan") h += tujuanPanel(k);
+  else if(S.tab==="materi") h += materiPanel(k);
+  else if(S.tab==="game") h += gamePanel(k);
+  else if(S.tab==="praktik") h += praktikPanel(k);
+  else if(S.tab==="lkpd") h += lkpdPanel(k);
+  else h += '<div class="panel">'+quiz("kb"+k.id, k.quiz)+'</div>';
+  return h;
+}
+
+function tujuanPanel(k){
+  return '<div class="cols"><div class="panel"><div class="label">Tujuan pembelajaran</div><p class="big">'+k.tujuan+'</p></div>'+
+    '<div class="panel"><div class="label">Siapkan</div><ul class="list">'+k.alat.map(function(a){ return '<li>'+a+'</li>'; }).join("")+'</ul></div></div>'+
+    '<div class="callout" style="margin-top:1em"><div class="label">Pertanyaan pemantik</div>'+k.pemantik+'</div>';
+}
+
+function materiPanel(k){
+  var tp = k.topics[S.topic], st = tp.steps[S.step], n = tp.steps.length, done = kp(k.id).r;
+  var h = '';
+  if(k.topics.length>1){
+    h += '<div class="topics">'+k.topics.map(function(t,i){
+      return '<button class="tp" aria-pressed="'+(i===S.topic)+'" data-a="topic" data-v="'+i+'">'+t.n+(done.indexOf(i)>=0?' ✓':'')+'</button>';
+    }).join("")+'</div>';
+  }
+  h += '<p class="intro">'+tp.intro+'</p>';
+  h += '<div class="step"><div class="num" aria-label="Langkah '+(S.step+1)+' dari '+n+'">'+(S.step+1)+'</div><div class="stxt">'+(st.h?'<h3>'+st.h+'</h3>':'')+'<p>'+st.d+'</p></div></div>';
+  h += '<div class="stepnav"><button class="btn" data-a="step" data-v="-1" '+(S.step===0?'disabled':'')+'>◀ Sebelumnya</button>'+
+    '<div class="dots" role="group" aria-label="Langkah">'+tp.steps.map(function(s,i){
+      return '<button class="dot" data-a="stepto" data-v="'+i+'" aria-label="Langkah '+(i+1)+'" '+(i===S.step?'aria-current="step"':'')+'></button>';
+    }).join("")+'</div>'+
+    '<button class="btn solid" data-a="step" data-v="1" '+(S.step===n-1?'disabled':'')+'>Berikutnya ▶</button></div>';
+  if(S.step===n-1) h += '<div class="callout" style="margin-top:1em"><div class="label">Coba sekarang</div>Peragakan gerakan ini bersama temanmu, lalu pindah ke tab Game untuk menguji dirimu.</div>';
+  if(tp.note) h += '<p class="note">'+tp.note+'</p>';
+  return h;
+}
+
+function praktikPanel(k){
+  var total = k.phases.reduce(function(s,p){ return s + p.m; }, 0);
+  var h = '<p class="intro">Satu pertemuan: '+total+' menit (2 JP). Ketuk tombol timer untuk memulai hitung mundur tiap tahap.</p>';
+  h += '<div class="seg" aria-hidden="true">'+k.phases.map(function(p,i){
+    return '<span style="flex:'+p.m+';opacity:'+(0.55+0.45*(i%2))+'">'+p.m+"'</span>";
+  }).join("")+'</div>';
+  h += '<ol class="phases">'+k.phases.map(function(p){
+    return '<li class="ph"><div class="min">'+p.m+'<small>menit</small></div><div><b>'+p.n+'</b><p>'+p.d+'</p></div>'+
+      '<button class="btn solid" data-a="tstart" data-m="'+p.m+'" data-l="'+k.short+' · '+p.n+'">▶ Timer '+p.m+':00</button></li>';
+  }).join("")+'</ol>';
+  h += '<p class="note">Selalu mulai dengan pemanasan dan akhiri dengan pendinginan. Periksa lapangan dan alat sebelum kegiatan dimulai.</p>';
+  return h;
+}
+
+function blank(s){ return s.replace(/_{3,}/g, '<span class="write">&nbsp;</span>'); }
+
+function lkpdPanel(k){
+  var h = '<div class="panel"><h2>LKPD '+k.id+'</h2><p class="sub" style="margin-bottom:.8em">Kerjakan berkelompok (3–4 orang).</p><ol class="qs">'+
+    k.lkpd.map(function(q){ return '<li>'+blank(q)+'</li>'; }).join("")+'</ol>';
+  if(k.extra==="peer"){
+    var rows = ["Badan membulat saat berguling","Dagu menempel dada","Berdiri dengan seimbang","Rangkaian gerak lancar"];
+    h += '<div class="tscroll"><table><thead><tr><th>Aspek</th><th class="c">Sudah</th><th class="c">Belum</th></tr></thead><tbody>'+
+      rows.map(function(r,i){
+        return '<tr><td>'+r+'</td><td class="c"><input type="radio" id="peer'+i+'a" name="peer'+i+'" aria-label="'+r+': sudah"></td><td class="c"><input type="radio" id="peer'+i+'b" name="peer'+i+'" aria-label="'+r+': belum"></td></tr>';
+      }).join("")+'</tbody></table></div>';
+  }
+  if(k.extra==="tes"){
+    var t = ["Lari 40 m (detik)","Loncat tegak (cm)","Sit-up 30 detik (kali)","Lari 600 m (menit:detik)"];
+    h += '<div class="tscroll"><table><thead><tr><th>Jenis tes</th><th>Hasil saya</th><th>Hasil pertemuan berikutnya</th></tr></thead><tbody>'+
+      t.map(function(r,i){
+        return '<tr><td>'+r+'</td><td><input type="text" id="tes'+i+'a" aria-label="'+r+': hasil saya"></td><td><input type="text" id="tes'+i+'b" aria-label="'+r+': hasil berikutnya"></td></tr>';
+      }).join("")+'</tbody></table></div>';
+  }
+  h += '</div><div class="panel" style="margin-top:1em"><h2>Refleksi</h2><ul class="qs" style="list-style:disc;margin-top:.6em">'+
+    k.refleksi.map(function(r){ return '<li>'+blank(r)+'</li>'; }).join("")+'</ul></div>';
+  return h;
+}
+
+function quiz(key, list){
+  var st = Q[key] || (Q[key] = {i:0, pick:null, score:0, ord:null, streak:0});
+  if(st.i >= list.length){
+    var pct = Math.round(st.score/list.length*100);
+    var msg = pct>=80 ? "Sangat baik! Pertahankan." : pct>=60 ? "Baik. Ulangi materi yang masih keliru." : "Ayo pelajari materinya sekali lagi, lalu coba lagi.";
+    return '<div class="result">'+mascot(pct>=60?"cheer":"sad","big")+'<div class="label">Skor kamu</div><div class="score">'+st.score+'/'+list.length+'</div><p class="big" style="margin:.4em 0 1em">'+msg+'</p><button class="btn solid" data-a="retry" data-k="'+key+'">Ulangi kuis</button></div>';
+  }
+  var q = list[st.i];
+  if(!st.ord) st.ord = shuffle(q.o.length);
+  var L = "ABCD", answered = st.pick !== null;
+  var opts = st.ord.map(function(orig, pos){
+    var c = "opt";
+    if(answered){ if(orig===q.a) c += " ok"; else if(orig===st.pick) c += " bad"; else c += " dim"; }
+    return '<button class="'+c+'" data-a="pick" data-k="'+key+'" data-v="'+orig+'" '+(answered?'disabled':'')+'><span class="L">'+L[pos]+'</span><span>'+q.o[orig]+'</span></button>';
+  }).join("");
+  var h = '<div class="qhead"><span>Soal '+(st.i+1)+' dari '+list.length+'</span><span>'+(st.streak>=2?'Beruntun x'+st.streak+' · ':'')+'Benar: '+st.score+'</span></div>'+
+    '<div class="bar"><i style="width:'+Math.round(st.i/list.length*100)+'%"></i></div>'+
+    '<p class="qtext">'+q.q+'</p><div class="opts">'+opts+'</div>';
+  if(answered){
+    var ok = st.pick === q.a;
+    h += '<div class="fb '+(ok?'ok':'bad')+'">'+mascot(ok?"cheer":"sad","sm")+'<div><b>'+(ok?OKS[(st.i+st.score)%OKS.length]:BADS[st.i%BADS.length])+'</b><div>'+q.e+'</div></div></div>'+
+      '<div style="margin-top:1em"><button class="btn solid" data-a="next" data-k="'+key+'">'+(st.i===list.length-1?'Lihat skor':'Soal berikutnya ▶')+'</button></div>';
+  }
+  return h;
+}
+
+function akhirView(){
+  return '<div class="kbhead"><span class="badge">Kuis</span><h1>Kuis Akhir</h1></div><p class="sub">10 soal dari kelima kegiatan belajar. Ketuk satu jawaban, lalu baca penjelasannya bersama.</p><div class="panel">'+quiz("akhir", FINAL)+'</div>';
+}
+
+function guruView(){
+  var h = '<div class="kbhead"><span class="badge">Guru</span><h1>Panduan Guru</h1></div><p class="sub">Ringkasan pelaksanaan dan penilaian untuk kelima kegiatan belajar.</p>';
+  h += '<div class="cols"><div class="panel"><div class="label">Alokasi waktu (usulan)</div><p class="big">3 pertemuan per KB × 2 JP</p><p class="note">1 JP = 35 menit. Sesuaikan dengan jadwal sekolah.</p></div>'+
+    '<div class="panel"><div class="label">Sarana</div><ul class="list"><li>Lapangan, bola voli mini atau bola plastik</li><li>Tongkat estafet, kerucut, peluit, stopwatch</li><li>Matras, meteran, bak pasir</li></ul></div>'+
+    '<div class="panel"><div class="label">Profil Pelajar Pancasila</div><ul class="list"><li>Bergotong royong</li><li>Mandiri</li><li>Bernalar kritis</li><li>Beriman dan bertakwa</li></ul></div></div>';
+  h += '<section class="sec"><h2>Rubrik keterampilan dan sikap</h2><p class="sub" style="margin:.2em 0 0">Skala 1–4: 4 sangat baik, 3 baik, 2 cukup, 1 perlu bimbingan.</p><div class="panel tscroll" style="margin-top:.8em"><table style="min-width:44em"><thead><tr><th>Aspek</th><th>Indikator</th><th>4</th><th>3</th><th>2</th><th>1</th></tr></thead><tbody>'+
+    RUBRIK.map(function(r){ return '<tr>'+r.map(function(c,i){ return i===0 ? '<td><b>'+c+'</b></td>' : '<td>'+c+'</td>'; }).join("")+'</tr>'; }).join("")+
+    '</tbody></table></div><p class="note">Nilai keterampilan dan sikap = (jumlah skor ÷ 24) × 100.</p></section>';
+  h += '<section class="sec"><h2>Soal uraian dan pedoman</h2><div class="panel"><ol class="qs">'+
+    '<li>Jelaskan langkah-langkah passing atas dalam bola voli mini.<p class="note">Skor maksimal 5. Kaki dilebarkan atau satu kaki di depan, lutut lentur, tangan di atas dahi dengan jari membentuk segitiga, dorong bola dengan meluruskan lutut dan siku.</p></li>'+
+    '<li>Sebutkan tiga aturan keselamatan saat melakukan senam lantai.<p class="note">Skor maksimal 5 (tiap aturan benar 2 poin, uraian jelas +1). Contoh: matras rata dan tidak licin, tidak menumpu berat badan pada kepala atau leher, ada bantuan teman atau guru, siswa yang sakit tidak melakukan guling.</p></li>'+
+    '<li>Susun menu sarapan sehat dan jelaskan alasan pilihanmu.<p class="note">Skor maksimal 5. Menu mengandung makanan pokok, lauk, sayur atau buah, dan air putih, disertai alasan yang masuk akal.</p></li>'+
+    '</ol><p class="note" style="margin-top:1em">Nilai pengetahuan = (skor yang diperoleh ÷ 25) × 100, dengan 10 soal pilihan ganda bernilai 1 poin dan 3 soal uraian bernilai maksimal 5 poin.</p></div></section>';
+  return h;
+}
+
+/* ---------- mini game ---------- */
+var G = null, RAF = 0;
+
+var GINFO = {
+  1:["Servis Tepat","Ketuk SERVIS! saat penanda masuk zona hijau. Kena 3 dari 5 servis untuk menang."],
+  2:["Susun Urutan","Ketuk kartu sesuai urutan yang benar, mulai dari langkah pertama. Ada dua ronde."],
+  3:["Aman atau Bahaya?","Baca pernyataan, lalu pilih Aman atau Bahaya. Benar 5 dari 6 untuk menang."],
+  4:["Pasangkan Kebugaran","Buka dua kartu. Pasangkan nama komponen dengan contoh latihannya."],
+  5:["Isi Piring Sehat","Kelompokkan tiap makanan: pokok, lauk, sayur, buah, atau perlu dikurangi. Benar 6 dari 8 untuk menang."]
+};
+var G2R = [
+  {t:"Ronde 1: tahap lompat jauh", items:["Awalan: berlari dengan kecepatan meningkat","Tolakan: menolak dengan satu kaki di papan tumpu","Melayang: tarik kedua lutut ke dada","Mendarat: kaki dijulurkan, lutut ditekuk"]},
+  {t:"Ronde 2: serah terima tongkat estafet", items:["Penerima berdiri di awal zona dan menoleh ke depan","Penerima mulai berlari saat pembawa mendekat","Penerima mengulurkan tangan ke belakang, telapak terbuka","Pemberi menaruh tongkat ke telapak tangan penerima"]}
+];
+var G3 = [
+  {q:"Memakai matras yang rata dan tidak licin", a:0, e:"Matras rata dan tidak licin mengurangi risiko cedera."},
+  {q:"Berguling di lantai keras tanpa matras", a:1, e:"Lantai keras berbahaya bagi punggung dan kepala."},
+  {q:"Menumpukan berat badan pada kepala atau leher", a:1, e:"Berat badan tidak boleh ditumpukan pada kepala atau leher."},
+  {q:"Dagu menempel dada saat guling depan", a:0, e:"Dagu menempel dada melindungi leher dan membantu badan membulat."},
+  {q:"Tetap berguling saat leher terasa nyeri", a:1, e:"Siswa yang nyeri leher atau punggung tidak melakukan gerakan guling."},
+  {q:"Meminta teman atau guru menjadi spotter", a:0, e:"Bantuan membuat gerakan lebih aman bagi yang masih ragu."}
+];
+var G4P = [["Kecepatan","Lari 40 m"],["Kelincahan","Lari zig-zag di antara kerucut"],["Daya ledak","Loncat tegak"],["Kelentukan","Peregangan duduk selonjor"],["Daya tahan otot","Sit-up 30 detik"]];
+var G5 = [
+  {q:"Nasi", a:0, e:"Nasi adalah makanan pokok, sumber tenaga."},
+  {q:"Tempe", a:1, e:"Tempe adalah lauk-pauk, membangun dan memperbaiki tubuh."},
+  {q:"Bayam", a:2, e:"Bayam adalah sayur, menjaga daya tahan tubuh dan pencernaan."},
+  {q:"Pisang", a:3, e:"Pisang adalah buah, sumber vitamin dan serat."},
+  {q:"Permen", a:4, e:"Permen terlalu manis. Makanan manis perlu dikurangi."},
+  {q:"Telur", a:1, e:"Telur adalah lauk-pauk."},
+  {q:"Jagung", a:0, e:"Jagung termasuk makanan pokok."},
+  {q:"Wortel", a:2, e:"Wortel adalah sayur."}
+];
+
+function stopGame(){
+  cancelAnimationFrame(RAF); RAF = 0;
+  if(G && G.tm) clearTimeout(G.tm);
+  G = null;
+}
+
+function gameInit(k){
+  stopGame();
+  var id = k.id;
+  if(id===1){
+    G = {id:1, shots:0, hits:0, pos:0, dir:1, spd:0.6, zone:0.5, half:0.11, done:false, over:null, msg:"Bersiap. Ketuk saat penanda berada di zona hijau."};
+    G.zone = 0.2 + Math.random()*0.6;
+    G.loop = function(){
+      var last = performance.now();
+      function f(now){
+        if(!G || G.id!==1 || G.done) return;
+        var dt = now - last; last = now;
+        G.pos += G.dir * G.spd * dt / 1000;
+        if(G.pos >= 1){ G.pos = 1; G.dir = -1; }
+        if(G.pos <= 0){ G.pos = 0; G.dir = 1; }
+        var m = $("gmark"); if(m) m.style.left = (G.pos*100)+"%";
+        RAF = requestAnimationFrame(f);
+      }
+      RAF = requestAnimationFrame(f);
+    };
+  }
+  else if(id===2) G = {id:2, round:0, placed:0, miss:0, order:shuffle(4), msg:"", over:null};
+  else if(id===3) G = {id:3, i:0, score:0, pick:null, over:null};
+  else if(id===4){
+    var cards = [], i;
+    G4P.forEach(function(p,j){ cards.push({t:p[0], p:j, f:false, m:false}); cards.push({t:p[1], p:j, f:false, m:false}); });
+    var ord = shuffle(cards.length);
+    G = {id:4, cards:ord.map(function(x){ return cards[x]; }), first:null, lock:false, moves:0, matched:0, pairs:G4P.length, over:null};
+  }
+  else G = {id:5, i:0, score:0, pick:null, over:null};
+}
+
+function gamePanel(k){
+  gameInit(k);
+  var info = GINFO[k.id];
+  return '<div class="panel game"><div class="ghead"><h2>'+info[0]+'</h2><p class="sub" style="margin:.2em 0 1em">'+info[1]+'</p></div><div id="gamebox">'+gameHTML()+'</div></div>';
+}
+function gameDraw(){ var b = $("gamebox"); if(b && G) b.innerHTML = gameHTML(); }
+
+function gameHTML(){
+  if(G.over){
+    var w = G.over.win;
+    return '<div class="result">'+mascot(w?"cheer":"sad","big")+'<h2>'+(w?"Hebat, kamu menang!":"Hampir berhasil!")+'</h2><p class="big" style="margin:.4em 0 1em">'+G.over.line+'</p>'+
+      '<button class="btn solid" data-a="gretry">Main lagi</button></div>';
+  }
+  if(G.id===1) return g1HTML();
+  if(G.id===2) return g2HTML();
+  if(G.id===4) return g4HTML();
+  return gcHTML();
+}
+
+function gameEnd(win, line){
+  var k = kp(G.id);
+  G.over = {win:win, line:line};
+  if(win){
+    if(!k.g){ k.g = 1; toast("Bintang game! +20 poin"); sfx("star"); save(); addXp(20); }
+    else { save(); addXp(5); sfx("win"); }
+    burst(innerWidth/2, innerHeight/3, 70);
+  }else sfx("bad");
+  drawStat();
+  gameDraw();
+}
+
+/* 1. Servis Tepat */
+function g1HTML(){
+  return '<div class="ghud" id="ghud">Servis '+(G.shots+1)+' dari 5 · Kena '+G.hits+'</div>'+
+    '<div class="track"><div class="zone" id="gzone" style="left:'+((G.zone-G.half)*100)+'%;width:'+(G.half*200)+'%"></div><div class="mark" id="gmark" style="left:'+(G.pos*100)+'%"></div></div>'+
+    '<p class="gmsg" id="gmsg">'+G.msg+'</p><button class="btn solid bigbtn" data-a="gserve">SERVIS!</button>';
+}
+function g1Shoot(){
+  if(!G || G.id!==1 || G.done) return;
+  var hit = Math.abs(G.pos - G.zone) <= G.half;
+  G.shots++;
+  if(hit){ G.hits++; G.msg = "Kena! Servismu masuk."; sfx("ok"); }
+  else { G.msg = "Meleset. Coba lagi."; sfx("bad"); }
+  if(G.shots >= 5){
+    G.done = true; cancelAnimationFrame(RAF);
+    gameEnd(G.hits >= 3, "Kamu mengenai "+G.hits+" dari 5 servis.");
+    return;
+  }
+  G.spd = 0.6 + G.shots*0.2;
+  G.zone = 0.2 + Math.random()*0.6;
+  var z = $("gzone"); if(z){ z.style.left = ((G.zone-G.half)*100)+"%"; z.style.width = (G.half*200)+"%"; }
+  $("ghud").textContent = "Servis "+(G.shots+1)+" dari 5 · Kena "+G.hits;
+  $("gmsg").textContent = G.msg;
+}
+
+/* 2. Susun urutan */
+function g2HTML(){
+  var r = G2R[G.round], h = '<p class="qtext" style="font-size:1.3em">'+r.t+'</p><ol class="slots">';
+  r.items.forEach(function(t,i){
+    h += '<li class="slot'+(i<G.placed?' filled':'')+'"><span class="sn">'+(i+1)+'</span><span>'+(i<G.placed?t:'')+'</span></li>';
+  });
+  h += '</ol>';
+  if(G.placed < 4){
+    h += '<div class="cardsrow">'+G.order.filter(function(i){ return i >= G.placed; }).map(function(i){
+      return '<button class="opt" data-a="g2" data-v="'+i+'"><span>'+r.items[i]+'</span></button>';
+    }).join("")+'</div>';
+  }else{
+    h += '<button class="btn solid" data-a="g2next">Lanjut ke ronde 2 ▶</button>';
+  }
+  if(G.msg) h += '<p class="gmsg">'+G.msg+'</p>';
+  h += '<p class="note">Kesalahan: '+G.miss+'</p>';
+  return h;
+}
+function g2Tap(i){
+  if(!G || G.id!==2 || G.placed>=4) return;
+  if(i === G.placed){
+    G.placed++; G.msg = "Tepat!"; sfx("ok");
+    if(G.placed === 4 && G.round === 1){ gameEnd(true, "Urutanmu benar dengan "+G.miss+" kesalahan."); return; }
+    if(G.placed === 4) G.msg = "Ronde 1 selesai.";
+  }else{
+    G.miss++; G.msg = "Belum tepat. Pikirkan langkah mana yang dilakukan lebih dulu."; sfx("bad");
+  }
+  gameDraw();
+}
+function g2Next(){
+  if(!G || G.id!==2) return;
+  G.round = 1; G.placed = 0; G.order = shuffle(4); G.msg = "";
+  gameDraw();
+}
+
+/* 3 dan 5. Pilihan cepat */
+function gcCfg(){
+  return G.id===3 ? {list:G3, opts:["Aman","Bahaya"], win:5, prompt:"Aman atau bahaya?"}
+    : {list:G5, opts:["Pokok","Lauk","Sayur","Buah","Kurangi"], win:6, prompt:"Makanan ini masuk kelompok apa?"};
+}
+function gcHTML(){
+  var c = gcCfg(), q = c.list[G.i], ans = G.pick !== null, n = c.list.length;
+  var opts = c.opts.map(function(o,i){
+    var cl = "opt";
+    if(ans){ if(i===q.a) cl += " ok"; else if(i===G.pick) cl += " bad"; else cl += " dim"; }
+    return '<button class="'+cl+'" data-a="gpick" data-v="'+i+'" '+(ans?'disabled':'')+'><span class="L">'+"ABCDE"[i]+'</span><span>'+o+'</span></button>';
+  }).join("");
+  var h = '<div class="qhead"><span>Kartu '+(G.i+1)+' dari '+n+'</span><span>Benar: '+G.score+'</span></div>'+
+    '<div class="bar"><i style="width:'+Math.round(G.i/n*100)+'%"></i></div>'+
+    '<div class="label">'+c.prompt+'</div><p class="qtext">'+q.q+'</p><div class="opts">'+opts+'</div>';
+  if(ans){
+    var ok = G.pick === q.a;
+    h += '<div class="fb '+(ok?'ok':'bad')+'">'+mascot(ok?"cheer":"sad","sm")+'<div><b>'+(ok?OKS[(G.i+G.score)%OKS.length]:BADS[G.i%BADS.length])+'</b><div>'+q.e+'</div></div></div>'+
+      '<div style="margin-top:1em"><button class="btn solid" data-a="gnext">'+(G.i===n-1?'Lihat hasil':'Kartu berikutnya ▶')+'</button></div>';
+  }
+  return h;
+}
+function gcPick(i){
+  if(!G || (G.id!==3 && G.id!==5) || G.pick!==null) return;
+  var c = gcCfg();
+  G.pick = i;
+  if(i === c.list[G.i].a){ G.score++; sfx("ok"); } else sfx("bad");
+  gameDraw();
+}
+function gcNext(){
+  if(!G || (G.id!==3 && G.id!==5)) return;
+  var c = gcCfg();
+  G.i++; G.pick = null;
+  if(G.i >= c.list.length) gameEnd(G.score >= c.win, "Skormu "+G.score+" dari "+c.list.length+".");
+  else gameDraw();
+}
+
+/* 4. Pasangkan */
+function g4HTML(){
+  return '<div class="ghud">Langkah: '+G.moves+' · Pasangan: '+G.matched+' dari '+G.pairs+'</div><div class="mgrid">'+
+    G.cards.map(function(c,i){
+      var up = c.f || c.m;
+      return '<button class="mcard'+(up?' up':'')+(c.m?' done':'')+'" data-a="gcard" data-v="'+i+'" '+(up?'disabled':'')+' aria-label="'+(up?c.t:'Kartu tertutup')+'">'+(up?c.t:'?')+'</button>';
+    }).join("")+'</div>';
+}
+function g4Flip(i){
+  if(!G || G.id!==4 || G.lock) return;
+  var c = G.cards[i];
+  if(c.f || c.m) return;
+  c.f = true; sfx("tap");
+  if(G.first === null){ G.first = i; gameDraw(); return; }
+  var a = G.cards[G.first];
+  G.moves++;
+  if(a.p === c.p){
+    a.m = c.m = true; a.f = c.f = false; G.first = null; G.matched++; sfx("ok");
+    if(G.matched === G.pairs){ gameEnd(true, "Semua pasangan ketemu dalam "+G.moves+" langkah."); return; }
+    gameDraw();
+  }else{
+    G.lock = true; gameDraw(); sfx("bad");
+    var gg = G;
+    G.tm = setTimeout(function(){
+      if(G !== gg) return;
+      a.f = false; c.f = false; G.first = null; G.lock = false; gameDraw();
+    }, 1000);
+  }
+}
+
+/* ---------- skor regu ---------- */
+function reguView(){
+  var max = Math.max.apply(null, R.map(function(r){ return r.s; }));
+  var h = '<div class="kbhead"><span class="badge">Lomba</span><h1>Skor Regu</h1></div><p class="sub">Ketuk tombol untuk menambah poin saat lomba estafet, permainan, atau kuis kelompok.</p><div class="teams">';
+  R.forEach(function(r,i){
+    h += '<div class="team'+(max>0 && r.s===max?' lead':'')+'" style="--c:var(--kb'+(i+1)+')"><input type="text" id="rn'+i+'" value="'+r.n+'" aria-label="Nama regu '+(i+1)+'">'+
+      '<div class="ts" aria-live="polite">'+r.s+'</div><div class="tb">'+
+      '<button class="btn" data-a="rs" data-i="'+i+'" data-v="-1">−1</button>'+
+      '<button class="btn" data-a="rs" data-i="'+i+'" data-v="1">+1</button>'+
+      '<button class="btn" data-a="rs" data-i="'+i+'" data-v="5">+5</button></div></div>';
+  });
+  h += '</div><p style="margin-top:1em"><button class="btn" data-a="rreset">Nol-kan semua skor</button></p>';
+  return h;
+}
+
+/* ---------- render ---------- */
+function renderNav(){
+  var items = [["home","Beranda",null]];
+  KB.forEach(function(k){ items.push([String(k.id), "KB "+k.id+" "+k.short, k.id]); });
+  items.push(["akhir","Kuis Akhir",null]); items.push(["regu","Skor Regu",null]); items.push(["guru","Panduan Guru",null]);
+  $("nav").innerHTML = items.map(function(it){
+    var cur = String(S.view)===it[0];
+    return '<button class="chip" data-a="go" data-v="'+it[0]+'" '+(cur?'aria-current="page"':'')+'>'+(it[2]?'<i style="background:var(--kb'+it[2]+')"></i>':'')+it[1]+'</button>';
+  }).join("");
+}
+
+function render(){
+  stopGame();
+  var m = $("main"), v = S.view;
+  m.style.removeProperty("--kb");
+  if(typeof v === "number"){ m.style.setProperty("--kb", "var(--kb"+v+")"); m.innerHTML = kbView(KB[v-1]); }
+  else if(v==="akhir"){ m.style.setProperty("--kb","var(--accent)"); m.innerHTML = akhirView(); }
+  else if(v==="guru"){ m.style.setProperty("--kb","var(--accent)"); m.innerHTML = guruView(); }
+  else if(v==="regu"){ m.style.setProperty("--kb","var(--accent)"); m.innerHTML = reguView(); }
+  else m.innerHTML = home();
+  renderNav();
+  if(S.tab==="game" && typeof v==="number" && G && G.loop && !G.over) G.loop();
+}
+
+function go(v){
+  S.view = /^[1-5]$/.test(String(v)) ? +v : v;
+  S.tab = "tujuan"; S.topic = 0; S.step = 0;
+  render();
+  window.scrollTo(0,0);
+}
+
+/* ---------- display settings ---------- */
+function applySize(){ document.documentElement.style.setProperty("--s", SIZES[sizeIdx]); }
+function toggleFs(){
+  try{
+    var d = document;
+    if(d.fullscreenElement){ d.exitFullscreen(); }
+    else if(d.documentElement.requestFullscreen){ var p = d.documentElement.requestFullscreen(); if(p && p.catch) p.catch(function(){}); }
+  }catch(e){}
+}
+
+/* ---------- timer ---------- */
+var T = {mode:"up", run:false, ms:0, total:300000, last:0, id:null, label:"Stopwatch"};
+function two(n){ return (n<10?"0":"")+n; }
+function drawTimer(){
+  var shown, el = $("tTime");
+  if(T.mode==="down"){
+    var rem = Math.max(0, T.total - T.ms), s = Math.ceil(rem/1000);
+    shown = two(Math.floor(s/60))+":"+two(s%60);
+    el.classList.toggle("end", rem===0);
+  }else{
+    var s2 = Math.floor(T.ms/1000);
+    shown = two(Math.floor(s2/60))+":"+two(s2%60)+"."+Math.floor((T.ms%1000)/100);
+    el.classList.remove("end");
+  }
+  el.textContent = shown;
+  $("tLabel").textContent = T.label;
+  $("tMain").textContent = T.run ? "Jeda" : (T.mode==="down" && T.ms>=T.total ? "Mulai lagi" : "Mulai");
+}
+function beep(){
+  try{
+    var C = window.AudioContext || window.webkitAudioContext; if(!C) return;
+    var c = new C();
+    [0,0.35,0.7].forEach(function(d){
+      var o = c.createOscillator(), g = c.createGain();
+      o.frequency.value = 880; o.connect(g); g.connect(c.destination);
+      g.gain.setValueAtTime(0.2, c.currentTime+d);
+      g.gain.exponentialRampToValueAtTime(0.001, c.currentTime+d+0.25);
+      o.start(c.currentTime+d); o.stop(c.currentTime+d+0.3);
+    });
+  }catch(e){}
+}
+function tick(){
+  var now = performance.now();
+  T.ms += now - T.last; T.last = now;
+  if(T.mode==="down" && T.ms >= T.total){ T.ms = T.total; stopTimer(); beep(); }
+  drawTimer();
+}
+function startTimer(){
+  if(T.mode==="down" && T.ms>=T.total) T.ms = 0;
+  T.run = true; T.last = performance.now();
+  clearInterval(T.id); T.id = setInterval(tick, 100);
+  drawTimer();
+}
+function stopTimer(){ T.run = false; clearInterval(T.id); T.id = null; }
+function openDock(){ $("dock").hidden = false; document.body.classList.add("dock-open"); drawTimer(); }
+function closeDock(){ stopTimer(); $("dock").hidden = true; document.body.classList.remove("dock-open"); }
+function setMode(mode, label, total){
+  stopTimer(); T.mode = mode; T.ms = 0; T.label = label;
+  if(total) T.total = total;
+  drawTimer();
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", function(e){
+  var t = e.target.closest("[data-a]");
+  if(!t) return;
+  var a = t.dataset.a, v = t.dataset.v, k = t.dataset.k;
+  if(a==="go"||a==="tab"||a==="topic"||a==="step"||a==="stepto"||a==="tstart") sfx("tap");
+  if(a==="go") go(v);
+  else if(a==="tab"){ S.tab = v; S.topic = 0; S.step = 0; render(); }
+  else if(a==="topic"){ S.topic = +v; S.step = 0; render(); }
+  else if(a==="step"){ var n = KB[S.view-1].topics[S.topic].steps.length; S.step = Math.max(0, Math.min(n-1, S.step + (+v))); render(); checkRead(); }
+  else if(a==="stepto"){ S.step = +v; render(); checkRead(); }
+  else if(a==="pick"){
+    var st = Q[k];
+    if(st && st.pick===null){
+      var list = k==="akhir" ? FINAL : KB[+k.slice(2)-1].quiz, r = t.getBoundingClientRect();
+      st.pick = +v;
+      if(st.pick===list[st.i].a){
+        st.score++; st.streak = (st.streak||0) + 1;
+        var pts = 10 + (st.streak>=3 ? 5 : 0);
+        addXp(pts); sfx("ok");
+        toast("+"+pts+" poin"+(st.streak>=3 ? " · Beruntun x"+st.streak : ""));
+        burst(r.left + r.width/2, r.top + r.height/2, 22);
+      }else{ st.streak = 0; sfx("bad"); }
+      render();
+    }
+  }
+  else if(a==="next"){
+    var s2 = Q[k], lst = k==="akhir" ? FINAL : KB[+k.slice(2)-1].quiz;
+    s2.i++; s2.pick = null; s2.ord = null;
+    if(s2.i >= lst.length) quizDone(k, s2, lst);
+    render();
+  }
+  else if(a==="retry"){ delete Q[k]; render(); }
+  else if(a==="gserve") g1Shoot();
+  else if(a==="g2") g2Tap(+v);
+  else if(a==="g2next") g2Next();
+  else if(a==="gpick") gcPick(+v);
+  else if(a==="gnext") gcNext();
+  else if(a==="gcard") g4Flip(+v);
+  else if(a==="gretry"){ gameInit(KB[S.view-1]); gameDraw(); if(G.loop) G.loop(); }
+  else if(a==="rs"){ var i = +t.dataset.i; R[i].s = Math.max(0, R[i].s + (+v)); saveR(); sfx(+v>0 ? "ok" : "tap"); render(); }
+  else if(a==="rreset"){ R.forEach(function(x){ x.s = 0; }); saveR(); render(); }
+  else if(a==="snd"){ P.snd = !P.snd; save(); sndLabel(); if(P.snd) sfx("ok"); }
+  else if(a==="reset"){
+    if(RESET){ P = {xp:0, snd:P.snd, fin:0, k:{}}; Q = {}; save(); RESET = false; drawStat(); render(); toast("Bintang dan poin dihapus."); }
+    else{
+      RESET = true; t.textContent = "Ketuk sekali lagi untuk menghapus bintang dan poin";
+      setTimeout(function(){ RESET = false; var b = $("resetBtn"); if(b) b.textContent = "Mulai dari awal"; }, 4000);
+    }
+  }
+  else if(a==="font"){ sizeIdx = Math.max(0, Math.min(SIZES.length-1, sizeIdx + (+v))); applySize(); store("pjok-size", sizeIdx); }
+  else if(a==="theme"){ var tb = $("themebox"); tb.hidden = !tb.hidden; if(!tb.hidden) drawThemeBox(); }
+  else if(a==="settheme") setTheme(v);
+  else if(a==="talk") talk();
+  else if(a==="fs") toggleFs();
+  else if(a==="dock"){ if($("dock").hidden) openDock(); else closeDock(); }
+  else if(a==="tstart"){ setMode("down", t.dataset.l, (+t.dataset.m)*60000); openDock(); startTimer(); }
+  else if(a==="tmain"){ if(T.run){ stopTimer(); drawTimer(); } else startTimer(); }
+  else if(a==="treset"){ stopTimer(); T.ms = 0; drawTimer(); }
+  else if(a==="tmode"){ if(v==="up") setMode("up","Stopwatch"); else setMode("down","Hitung mundur 5 menit",300000); }
+  else if(a==="tclose") closeDock();
+});
+
+document.addEventListener("input", function(e){
+  var el = e.target;
+  if(el && el.id && /^rn[0-3]$/.test(el.id)){ R[+el.id.slice(2)].n = el.value; saveR(); }
+});
+
+/* ---------- start ---------- */
+(function(){
+  var sz = parseInt(load("pjok-size"),10); if(sz>=0 && sz<SIZES.length) sizeIdx = sz;
+  var th = load("pjok-theme2"); if(th && THEMES.some(function(t){ return t.k===th; })) themeKey = th;
+  applySize(); applyTheme(); sndLabel(); drawStat();
+  if(!document.documentElement.requestFullscreen) $("fsBtn").hidden = true;
+  var h = (location.hash||"").replace("#","");
+  var m = /^kb([1-5])$/.exec(h);
+  if(m) S.view = +m[1]; else if(h==="akhir"||h==="guru"||h==="regu") S.view = h;
+  render();
+  drawTimer();
+})();
+</script>
+
+</body></html>
