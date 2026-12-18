@@ -25,5 +25,3 @@ Speaker bila ingin memakai suara pada game dan timer.
 Bola voli mini, tongkat estafet, matras, meteran, stopwatch, dan kerucut untuk kegiatan praktik, sesuai kebutuhan tiap KB.
 Bintang dan poin siswa tersimpan di browser perangkat yang dipakai. Tombol Mulai dari awal di Beranda menghapusnya, misalnya saat berganti kelas.
 Jawaban LKPD dan skor regu tidak dikirim ke guru. Guru mencatat penilaian pada rubrik.
-Alamat modul: https://claude.ai/artifact/QUCZE5XaehNjGae8E22pVT
-Modul ini mengikuti elemen PJOK Fase C Kurikulum Merdeka. Samakan rumusan tujuan dan penilaian dengan Capaian Pembelajaran dan buku resmi yang dipakai sekolah.
